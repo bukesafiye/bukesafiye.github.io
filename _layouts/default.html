@@ -143,8 +143,9 @@
           <a href="{{ base | append: 'privacy.html' | relative_url }}"><span class="tr">Gizlilik</span><span class="en">Privacy</span></a>
           {%- endunless %}
           <a href="{{ base | append: 'support.html' | relative_url }}"><span class="tr">Destek</span><span class="en">Support</span></a>
+          <a href="{{ '/gizlilik/' | relative_url }}"><span class="tr">Site gizliliği</span><span class="en">Site privacy</span></a>
           {%- else %}
-          <a href="{{ '/developers.html#privacy' | relative_url }}"><span class="tr">Gizlilik</span><span class="en">Privacy</span></a>
+          <a href="{{ '/gizlilik/' | relative_url }}"><span class="tr">Gizlilik</span><span class="en">Privacy</span></a>
           {%- endif %}
           <a href="{{ '/developers.html' | relative_url }}"><span class="tr">Geliştiriciler</span><span class="en">Developers</span></a>
           <a href="{{ '/beta/' | relative_url }}">Beta</a>
