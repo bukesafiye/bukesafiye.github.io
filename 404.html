@@ -1,0 +1,56 @@
+---
+layout: default
+full: true
+title: Sayfa bulunamadı / Page not found
+description: Bu sayfa kaybolmuş. — This page got lost.
+permalink: /404.html
+sitemap: false
+---
+{%- comment -%}
+GitHub Pages yanlış/eski bir adreste bu sayfayı gösterir. Bağlantılar mutlak (/...) olmalı:
+sayfa hangi adreste açılırsa açılsın çalışsın.
+{%- endcomment -%}
+<style>
+  .nf { min-height: 62vh; display: grid; place-items: center; text-align: center; padding: 56px 0 72px; }
+  .nf .nf-kod { font: 800 clamp(96px, 26vw, 180px)/.9 var(--display); letter-spacing: -.04em; margin: 0;
+    background: linear-gradient(180deg, var(--accent), color-mix(in srgb, var(--accent) 25%, transparent));
+    -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .nf-hayalet { display: inline-block; font-size: 44px; margin-top: 8px; animation: nf-suzul 3.2s ease-in-out infinite; }
+  @keyframes nf-suzul { 0%, 100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-12px) rotate(4deg); } }
+  @media (prefers-reduced-motion: reduce) { .nf-hayalet { animation: none; } }
+  .nf h1 { margin: 14px 0 10px; font-size: clamp(24px, 5vw, 34px); }
+  .nf p { max-width: 520px; margin: 0 auto 10px; color: var(--muted); }
+  .nf-liste { list-style: none; padding: 0; margin: 18px auto 28px; max-width: 460px; text-align: left; color: var(--muted); }
+  .nf-liste li { padding: 6px 0 6px 28px; position: relative; }
+  .nf-liste li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+  .nf-liste li.yok::before { content: "✕"; color: #ff7a7a; }
+  .nf-dugmeler { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+</style>
+
+<section class="nf">
+  <div class="wrap">
+    <p class="nf-kod" aria-hidden="true">404</p>
+    <span class="nf-hayalet" aria-hidden="true">👻</span>
+
+    <h1><span class="tr">Bu sayfa kaybolmuş.</span><span class="en">This page got lost.</span></h1>
+    <p>
+      <span class="tr">Aradığın sayfayı her yerde aradık ama bulamadık. Ya taşındı, ya hiç var olmadı, ya da bir hayalet aldı götürdü.</span>
+      <span class="en">We looked everywhere for this page and came up empty. It moved, it never existed, or a ghost walked off with it.</span>
+    </p>
+
+    <ul class="nf-liste">
+      <li><span class="tr">Kayıp Eşya Bürosu'na sorduk</span><span class="en">Asked the Lost &amp; Found Office</span></li>
+      <li><span class="tr">Dedektif Bros dosyayı inceledi</span><span class="en">Dedektif Bros opened a case file</span></li>
+      <li><span class="tr">Gece vardiyasındaki hayaletlere danıştık</span><span class="en">Checked with the night-shift ghosts</span></li>
+      <li class="yok"><span class="tr">Sayfa hâlâ ortada yok</span><span class="en">Page still missing</span></li>
+    </ul>
+
+    <p><span class="tr">İyi haber: Eve dönen yol hâlâ açık.</span><span class="en">Good news: the road home is still open.</span></p>
+
+    <div class="nf-dugmeler" style="margin-top: 22px">
+      <a class="btn primary" href="/"><span class="tr">🏠 Eve dön</span><span class="en">🏠 Go back home</span></a>
+      <a class="btn" href="/#games"><span class="tr">Oyunlara bak</span><span class="en">See the games</span></a>
+      <a class="btn" href="/test/"><span class="tr">Test rehberi</span><span class="en">Testing guide</span></a>
+    </div>
+  </div>
+</section>
