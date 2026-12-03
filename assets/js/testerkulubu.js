@@ -290,19 +290,37 @@
   function kopyaDugme(liste) { return '<button type="button" class="btn tk-kopyala" data-kopya="' + liste + '">' + IKON_KOPYA + '<span>' + t('Listeyi kopyala', 'Copy list') + '</span></button>'; }
   function durumEt(durum) { var d = DURUM[durum] || [durum, durum]; return '<span class="tk-durum tk-durum-' + esc(durum) + '">' + t(d[0], d[1]) + '</span>'; }
 
-  function hesapCiz() {
+  // Hesabım önbelleği: son "ben" cevabı tarayıcıda (oturuma bağlı) saklanır. Sayfa açılınca / Yenile'de önce bu çizilir,
+  // güncel veri arkada gelir ve değiştiyse ekran yeniden çizilir (veri çoğunlukla aynı kaldığı için bekleme hissedilmez).
+  var ONBELLEK = 'tk-hesap-onbellek';
+  function onbellekOku() { try { var o = JSON.parse(localStorage.getItem(ONBELLEK) || 'null'); return o && o.jeton === jetonAl() ? o : null; } catch (e) { return null; } }
+  function onbellekYaz(r) { try { if (r) localStorage.setItem(ONBELLEK, JSON.stringify({ jeton: jetonAl(), r: r })); else localStorage.removeItem(ONBELLEK); } catch (e) {} }
+
+  // onbellekten: yalnız sayfa açılışında true (Yenile / işlem sonrası eski veri bir an görünüp ekranı geri sarmasın)
+  function hesapCiz(onbellekten) {
     var kutu = $('tkHesap');
     if (!jetonAl()) {
       // Girişsizken Hesabım bölümü görünmez; giriş başlığın sağındaki düğmeden açılır
       kutu.innerHTML = '';
       $('hesabim').hidden = true;
       dugmeGuncelle(null);
+      onbellekYaz(null);
       return;
     }
     $('hesabim').hidden = false;
+    var o = onbellekOku(), son = o ? JSON.stringify(o.r) : null;
+    if (o && onbellekten) hesapYaz(o.r); else son = null;
     api({ is: 'ben', jeton: jetonAl() }).then(function (r) {
       if (r.hata === 'oturum') { jetonYaz(null); return hesapCiz(); }
-      if (r.hata) { mesaj(kutu, hataMetni(r.hata), 'hata'); return; }
+      if (r.hata) { if (!o) mesaj(kutu, hataMetni(r.hata), 'hata'); else yenileBitti(); return; }
+      onbellekYaz(r);
+      if (JSON.stringify(r) !== son) hesapYaz(r); else yenileBitti();   // değişmediyse ekrana dokunma (açık formlar bozulmasın)
+    });
+  }
+  function yenileBitti() { var yb = $('tkYenile'); if (yb) { yb.disabled = false; yb.innerHTML = t('Yenile', 'Refresh'); } }
+
+  function hesapYaz(r) {
+      var kutu = $('tkHesap');
       dugmeGuncelle(r.uye.gmail);
       var html = '<div class="tk-hesap-ust"><span>' + t('Giriş yapan', 'Signed in as') + ' <b>' + esc(r.uye.gmail) + '</b></span><button type="button" class="btn" id="tkCikis">' + t('Çıkış', 'Sign out') + '</button></div>';
 
@@ -385,10 +403,9 @@
       }
       if (!r.uygulamalar.length && !aktif.length) html += '<p class="muted">' + t('Henüz uygulaman ya da aktif testin yok. Yukarıdan bir teste katıl ya da uygulamanı ekle!', 'No apps or active tests yet. Join a test above or add your app!') + '</p>';
       kutu.innerHTML = html;
-      $('tkCikis').onclick = function () { jetonYaz(null); mailYaz(null); hesapCiz(); };
+      $('tkCikis').onclick = function () { jetonYaz(null); mailYaz(null); onbellekYaz(null); hesapCiz(); };
       var yb = $('tkYenile');
       if (yb) yb.onclick = function () { yb.disabled = true; yb.innerHTML = t('Yenileniyor…', 'Refreshing…'); hesapCiz(); };
-    });
   }
 
   function soruAc(testId) {
@@ -565,7 +582,7 @@
     $('tkBasvuru').onsubmit = basvur;
     $('tkGirisForm').onsubmit = giris;
     listeCiz();
-    hesapCiz();
+    hesapCiz(true);   // açılışta önce önbellekteki hesap, güncel veri arkadan
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', basla); else basla();
 })();

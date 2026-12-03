@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mirogames.mahallepatronu",
+      "sha256_cert_fingerprints": [
+        "3A:8A:38:BC:2E:9F:55:CD:BB:C1:80:AB:6A:F5:34:0A:69:5B:F9:39:43:A0:79:9A:21:55:BA:CF:EC:D7:22:70",
+        "F6:35:04:C9:92:7A:3A:5D:D2:AE:D7:E7:27:8D:72:74:08:AF:ED:21:B0:F1:FB:C4:52:84:2F:B5:AF:73:6C:DF"
+      ]
+    }
+  }
+]

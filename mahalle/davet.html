@@ -1,0 +1,115 @@
+---
+layout: null
+permalink: /mahalle/davet/
+sitemap: false
+---
+{%- comment -%}
+Mahalle Patronu arkadaş daveti: bukesafiye.github.io/mahalle/davet/?k=KOD (oyundaki Arkadaşlar › Paylaş bu bağlantıyı gönderir).
+- Oyun yüklüyse iOS Universal Link / Android App Link bağlantıyı doğrudan uygulamada açar (bu sayfa hiç görünmez);
+  uygulama kodu alıp "arkadaş olalım mı?" sorar (www/ui/online/davet.js).
+- Uygulamada açılmazsa (yüklü değil ya da WhatsApp tarayıcısı): bu sayfa davet edenin adını (Supabase davet_ad, herkese açık
+  yalnız ad döner), kodu (kopyala), "Uygulamada aç" (mahallepatronu:// şeması), mağaza düğmelerini ve tarayıcıda oyna'yı gösterir.
+  Tarayıcıda oyna bağlantısı ?davet=KOD taşır: web oyunu daveti aynı şekilde uygular.
+{%- endcomment -%}
+{%- assign g = site.data.games | where: 'slug', 'mahallepatronu' | first -%}
+{%- assign gorsel = '/assets/img/mahallepatronu-paylas.jpg' | absolute_url -%}
+<!doctype html>
+<html lang="tr" data-lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{ g.name.tr }} · Arkadaş daveti</title>
+  <meta name="description" content="Mahalle Patronu'nda arkadaş olalım! Dükkân aç, şube kur, mahallenin patronu ol.">
+  <meta property="og:title" content="Mahalle Patronu'nda arkadaş olalım!">
+  <meta property="og:description" content="Dokun: oyunu aç ya da indir, davet kodu kendiliğinden gelsin. Dükkân aç, şube kur, mahallenin patronu ol.">
+  <meta property="og:image" content="{{ gorsel }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MiroGames">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{{ gorsel }}">
+  <link rel="icon" type="image/png" href="{{ g.icon | relative_url }}">
+{% include analytics.html %}
+  <style>
+    :root { color-scheme: dark; --c: {{ g.color }}; --altin: #e2ae4a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100svh; display: grid; place-items: center; padding: 28px 18px calc(28px + env(safe-area-inset-bottom));
+      background: radial-gradient(60% 55% at 50% 30%, rgba(226, 120, 60, .42), transparent 75%), #1c0709; color: #fff3df;
+      font: 16px/1.5 -apple-system, "Segoe UI", system-ui, sans-serif; text-align: center; }
+    main { width: 100%; max-width: 420px; }
+    .logo { width: min(100%, 360px); height: auto; filter: drop-shadow(0 14px 30px rgba(0, 0, 0, .45)); }
+    .logo.en, [data-lang="en"] .logo.tr { display: none; }
+    [data-lang="en"] .logo.en { display: inline; }
+    h1 { font-size: 20px; margin: 10px 0 4px; font-weight: 800; }
+    p { margin: 0 0 20px; color: #d9c3a8; font-size: 15px; }
+    .dugmeler { display: flex; flex-direction: column; gap: 10px; }
+    a.d { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 12px 18px; border-radius: 14px;
+      font-weight: 800; font-size: 17px; text-decoration: none; color: #1c1206; background: var(--c); box-shadow: 0 10px 30px -10px var(--c); }
+    a.d.ikinci { color: #fff3df; background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .14); box-shadow: none; }
+    a.d small { font-weight: 600; opacity: .75; font-size: 13px; }
+    .not { margin: 16px 0 0; font-size: 13px; color: #b9a38b; }
+    .not a { color: inherit; }
+    [hidden] { display: none !important; }
+    [data-lang="tr"] .en, [data-lang="en"] .tr { display: none; }
+  </style>
+  <style>
+    .kod { display: inline-flex; align-items: center; gap: 10px; margin: 4px 0 18px; padding: 10px 14px; border-radius: 14px;
+      background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .14); }
+    .kod b { font: 800 26px/1 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .18em; color: var(--altin); }
+    .kod button { font: 700 14px/1 inherit; color: #1c1206; background: var(--altin); border: 0; border-radius: 10px; padding: 9px 12px; cursor: pointer; }
+    h1 b { color: var(--altin); }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="logo tr" src="{{ g.logo.tr | relative_url }}" alt="{{ g.name.tr }}" width="900" height="498">
+    <img class="logo en" src="{{ g.logo.en | relative_url }}" alt="{{ g.name.en }}" width="900" height="498">
+    <h1><span class="tr"><b id="ad-tr">Bir arkadaşın</b> seni davet ediyor</span><span class="en"><b id="ad-en">A friend</b> invited you</span></h1>
+    <p><span class="tr">Oyunu aç, davet kodu kendiliğinden gelsin; tek dokunuşla arkadaş olun.</span><span class="en">Open the game and the invite code fills in itself; become friends with one tap.</span></p>
+    <div class="kod" id="kodKutu" hidden><b id="kod"></b><button type="button" id="kopyala"><span class="tr">Kopyala</span><span class="en">Copy</span></button></div>
+    <div class="dugmeler">
+      <a class="d" id="uygulama" href="#" hidden>📱 <span class="tr">Uygulamada aç</span><span class="en">Open in the app</span></a>
+      {%- if g.testflight %}
+      <a class="d ikinci" id="ios" href="{{ g.testflight }}" rel="noopener" hidden><span class="tr">iPhone'a kur</span><span class="en">Install on iPhone</span> <small>· TestFlight</small></a>
+      {%- endif %}
+      {%- if g.google_play %}
+      <a class="d ikinci" id="android" href="{{ g.google_play }}" rel="noopener" hidden><span class="tr">Android'e kur</span><span class="en">Install on Android</span> <small>· Google Play</small></a>
+      {%- elsif g.play_test %}
+      <a class="d ikinci" id="android" href="{{ '/test/' | relative_url }}" rel="noopener" hidden><span class="tr">Android'e kur</span><span class="en">Install on Android</span> <small>· <span class="tr">test rehberi</span><span class="en">testing guide</span></small></a>
+      {%- endif %}
+      <a class="d ikinci" id="oyna" href="{{ g.web }}" rel="noopener">▶ <span class="tr">Tarayıcıda oyna</span><span class="en">Play in browser</span></a>
+    </div>
+    <p class="not"><span class="tr">Kurduktan sonra bu bağlantıya tekrar dokun ya da kodu oyunda Mahalle › Arkadaşlar'a yaz.</span><span class="en">After installing, tap this link again or enter the code in Neighbourhood › Friends.</span></p>
+    <p class="not"><a href="{{ '/mahalle/' | relative_url }}"><span class="tr">Oyun hakkında</span><span class="en">About the game</span></a> · MiroGames</p>
+  </main>
+  <script>
+    (function () {
+      var SB = 'https://wgcrjolzmyvdtunnypgs.supabase.co', KEY = 'sb_publishable_-l57JDS7C5C7WbclkbIACg_92d4bmrO';
+      var ua = navigator.userAgent || '';
+      var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      var android = /Android/i.test(ua);
+      var $ = function (id) { return document.getElementById(id); };
+      var lang = (navigator.language || 'tr').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
+      document.documentElement.setAttribute('data-lang', lang); document.documentElement.lang = lang;
+      var kod = (new URLSearchParams(location.search).get('k') || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
+      if (ios) $('ios') && ($('ios').hidden = false);
+      if (android) $('android') && ($('android').hidden = false);
+      if (!/^[A-Z0-9]{6}$/.test(kod)) return;
+      $('kod').textContent = kod; $('kodKutu').hidden = false;
+      $('kopyala').onclick = function () {
+        (navigator.clipboard ? navigator.clipboard.writeText(kod) : Promise.reject()).then(function () {
+          $('kopyala').textContent = lang === 'tr' ? 'Kopyalandı' : 'Copied'; }).catch(function () {});
+      };
+      // Uygulama yüklüyse özel şema açar (WhatsApp içi tarayıcı Universal Link'i atlayınca)
+      if (ios || android) { var u = $('uygulama'); u.href = 'mahallepatronu://davet?k=' + kod; u.hidden = false; }
+      var web = $('oyna'); web.href = web.href.replace(/[?#].*$/, '') + '?davet=' + kod;
+      fetch(SB + '/rest/v1/rpc/davet_ad', { method: 'POST', headers: { apikey: KEY, Authorization: 'Bearer ' + KEY, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ p_kod: kod }) }).then(function (r) { return r.ok ? r.json() : null; }).then(function (ad) {
+          if (ad && typeof ad === 'string') { $('ad-tr').textContent = ad; $('ad-en').textContent = ad; }
+        }).catch(function () {});
+    })();
+  </script>
+</body>
+</html>

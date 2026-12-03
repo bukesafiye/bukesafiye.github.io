@@ -2,6 +2,9 @@ url: https://bukesafiye.github.io
 title: MiroGames
 description: Games by MiroGames
 theme: jekyll-theme-minimal
+# .well-known: iOS Universal Link (apple-app-site-association) ve Android App Link (assetlinks.json) doğrulaması
+include:
+  - .well-known
 exclude:
   - CLAUDE.md
 # Google AdSense. Ads appear only where _includes/ad.html is placed, and only

@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["28SJ6RQU84.com.mirogames.mahallepatronu"],
+        "components": [{ "/": "/mahalle/davet/*", "comment": "Mahalle Patronu arkadaş daveti" }]
+      }
+    ]
+  }
+}
