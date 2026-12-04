@@ -16,6 +16,16 @@ GitHub Pages can't redirect on the server, so the script below does it.
   <meta name="robots" content="noindex">
   <title>{{ g.name.tr }} · MiroGames</title>
   <link rel="canonical" href="{{ home }}">
+  {%- comment -%} Link preview (Threads, Instagram, WhatsApp, X): without these the shared /indir/ link shows as a bare URL {%- endcomment %}
+  <meta name="description" content="{{ g.summary.tr | escape }}">
+  <meta property="og:title" content="{{ g.name.tr | escape }} · MiroGames">
+  <meta property="og:description" content="{{ g.summary.tr | escape }}">
+  {% if g.icon %}<meta property="og:image" content="{{ g.icon | absolute_url }}">{% endif %}
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MiroGames">
+  <meta property="og:locale" content="tr_TR">
+  <meta name="twitter:card" content="summary">
 {% include analytics.html %}
   <script>
     (function () {
