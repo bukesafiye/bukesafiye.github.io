@@ -15,6 +15,19 @@ Home page card for one game or app (index.html):
     {%- endif %}
     <span class="status"><span class="tr">{{ g.status.tr }}</span><span class="en">{{ g.status.en }}</span></span>
   </a>
+  {%- comment -%} Phones and touch devices: store buttons + QR right under the art (site.css .card-get); the small QR
+  in .card-foot is hidden there. Desktop keeps the QR in .card-foot. {%- endcomment %}
+  {%- if g.app_store or g.google_play or g.play_test or g.testflight %}
+  <div class="card-get">
+    <div class="card-get-btns">{%- include store.html game=g %}</div>
+    {%- if g.google_play or g.app_store %}
+    <figure class="card-qr">
+      <div class="qr" data-qr="{{ url | append: 'indir/' | relative_url }}"></div>
+      <figcaption><span class="tr">Telefonla okut</span><span class="en">Scan to get</span></figcaption>
+    </figure>
+    {%- endif %}
+  </div>
+  {%- endif %}
   <div class="card-body">
     <div class="card-title">
       <img src="{{ g.icon | replace: '.png', '-128.webp' | relative_url }}" alt="" width="48" height="48">
