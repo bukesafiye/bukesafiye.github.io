@@ -185,7 +185,7 @@
   summary:
     tr: "Seyyar tezgâhla başla, dükkân aç, şube kur, mahallenin patronu ol. 20'den fazla meslek, 40 şehir; ortak hal piyasası, ihale ve sohbet."
     en: "Start with a market stall, open shops, add branches and become the boss of the neighbourhood. 20+ trades, 40 cities; a shared market, tenders and chat."
-  status: { tr: "Yakında", en: "Coming soon" }
+  status: { tr: "Google Play'de · App Store yakında", en: "On Google Play · App Store coming soon" }
   chips:
     - { tr: "Simülasyon", en: "Simulation" }
     - { tr: "Ekonomi", en: "Economy" }
@@ -198,7 +198,7 @@
   logo: { tr: /assets/img/mahallepatronu-logo-tr.webp, en: /assets/img/mahallepatronu-logo-en.webp }
   testflight: https://testflight.apple.com/join/9nTwMHXt
   web: https://mahallepatronu.vercel.app/   # tarayıcıda oynanır (paylaşım sayfası /mahalle/)
-  play_test: com.mirogames.mahallepatronu
+  google_play: https://play.google.com/store/apps/details?id=com.mirogames.mahallepatronu
   beta: 0
 
 - slug: apartman-simulatoru
