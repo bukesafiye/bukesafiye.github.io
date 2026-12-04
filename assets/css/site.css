@@ -146,6 +146,16 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.15; margin: 0 0 .5em; l
 .store-qr figcaption { margin-top: 7px; font-size: 12px; font-weight: 600; color: var(--muted); letter-spacing: .02em; }
 .store-qr p { margin: 0 0 22px; max-width: 16ch; font-size: 14px; color: var(--muted); }
 @media (max-width: 600px), (pointer: coarse) { .store-qr { display: none; } }
+/* Game page on phones and touch devices: store buttons + QR at the top of the hero (.mobile-get, _layouts/game.html);
+   the store buttons further down are hidden there so they don't appear twice. */
+.mobile-get { display: none; }
+@media (max-width: 600px), (pointer: coarse) {
+  .mobile-get { display: block; margin: -24px 0 26px; }
+  .mobile-get .store-qr { display: flex; margin-top: 16px; }
+  .mobile-get .store-qr .qr { width: 96px; height: 96px; padding: 8px; }
+  .mobile-get .store-qr p { margin-bottom: 18px; }
+  .game-hero-grid > div > .hero-actions > a.btn.primary { display: none; }
+}
 .chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
 .chips li {
   font-size: 13px; font-weight: 500; color: var(--text);
