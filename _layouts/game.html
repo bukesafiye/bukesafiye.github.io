@@ -13,14 +13,7 @@ Every text field is { tr: "...", en: "..." }.
 <section class="game-hero">
   <div class="wrap game-hero-grid">
     <div>
-      {%- comment -%} Phones and touch devices: store buttons + QR at the very top, so visitors can download
-      right away (the same buttons in .hero-actions and the QR below are hidden there, see site.css .mobile-get). {%- endcomment %}
-      {%- if g.app_store or g.google_play or g.play_test or g.testflight %}
-      <div class="mobile-get">
-        <div class="hero-actions">{%- include store.html game=g %}</div>
-        {%- include store.html game=g part='qr' %}
-      </div>
-      {%- endif %}
+      {%- include mobile-get.html game=g %}
       {%- if g.logo.tr == g.logo.en %}
       <img class="game-logo" src="{{ g.logo.tr | relative_url }}" alt="{{ g.name.en }}">
       {%- else %}

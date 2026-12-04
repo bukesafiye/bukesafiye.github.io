@@ -1,0 +1,12 @@
+{%- comment -%}
+Phones and touch devices: store buttons + QR at the very top of a game page's hero, so visitors can download
+right away. The same buttons in .hero-actions further down are hidden there (site.css .mobile-get).
+  {% include mobile-get.html game=g %}   first thing inside .game-hero-grid > div
+{%- endcomment -%}
+{%- assign mg = include.game -%}
+{%- if mg.app_store or mg.google_play or mg.play_test or mg.testflight %}
+<div class="mobile-get">
+  <div class="hero-actions">{%- include store.html game=mg %}</div>
+  {%- include store.html game=mg part='qr' %}
+</div>
+{%- endif %}
