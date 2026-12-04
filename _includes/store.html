@@ -4,18 +4,23 @@ Store buttons and QR codes for one game.
   {% include store.html game=g part='qr' %}  QR card (after .hero-actions)
 Links come from the game's google_play / app_store in _data/games.yml. With no link the include renders nothing,
 so the page keeps its "coming soon" button. A game not on Google Play yet but in testing
-(play_test / testflight) gets a "Join the test" button to /test/?oyun=<slug> instead. The QR code points to /Store/<slug>/indir/
+(play_test / testflight) gets a "Join the test" button to /test/?oyun=<slug> instead. A game on Google Play but not on
+the App Store yet gets a TestFlight button for iPhone (its testflight link), and the QR sends iPhones there too. The QR code points to /Store/<slug>/indir/
 (_layouts/store-redirect.html), which picks the store for the phone. It is drawn by
 /assets/js/qrcode.js and hidden on phones and touch devices (there the button is enough).
 {%- endcomment -%}
 {%- assign play = include.game.google_play -%}
 {%- assign apple = include.game.app_store -%}
+{%- unless apple %}{% assign tf = include.game.testflight %}{% endunless -%}
 {%- if include.part != 'qr' %}
 {%- if apple %}
 <a class="btn primary" href="{{ apple }}">App Store</a>
 {%- endif %}
 {%- if play %}
 <a class="btn primary" href="{{ play }}">Google Play</a>
+{%- if tf %}
+<a class="btn primary" href="{{ tf }}">TestFlight <small>(iOS)</small></a>
+{%- endif %}
 {%- elsif include.game.play_test or include.game.testflight %}
 {%- comment -%} Not on Google Play yet: send testers to the steps on /test/, with this game marked (test.md reads ?oyun=). {%- endcomment %}
 <a class="btn primary" href="{{ '/test/' | relative_url }}?oyun={{ include.game.slug }}"><span class="tr">Teste katıl</span><span class="en">Join the test</span></a>
@@ -23,7 +28,7 @@ so the page keeps its "coming soon" button. A game not on Google Play yet but in
 {%- elsif play or apple %}
 {%- comment -%} One QR for both stores: /indir/ sends each phone to its own store. {%- endcomment -%}
 <div class="store-qr">
-  <figure><div class="qr" data-qr="{{ '/Store/' | append: include.game.slug | append: '/indir/' | relative_url }}"></div><figcaption>{% if apple %}App Store{% endif %}{% if apple and play %} · {% endif %}{% if play %}Google Play{% endif %}</figcaption></figure>
+  <figure><div class="qr" data-qr="{{ '/Store/' | append: include.game.slug | append: '/indir/' | relative_url }}"></div><figcaption>{% if apple %}App Store{% endif %}{% if apple and play %} · {% endif %}{% if play %}Google Play{% endif %}{% if tf %} · TestFlight{% endif %}</figcaption></figure>
   <p><span class="tr">İndirmek için telefonunla okut</span><span class="en">Scan with your phone to download</span></p>
 </div>
 {%- endif %}
