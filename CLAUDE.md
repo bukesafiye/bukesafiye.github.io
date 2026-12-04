@@ -26,7 +26,7 @@ color theme are generated from `_data/games.yml`, so step 2 does most of the wor
    optional `theme` (`glow`, `bg`, `surface`, `surface_2`, `text`, `muted`, `button_text` for a
    light accent), optional `card_bg`, `icon`, and `logo: { tr, en }`. Once the game is live, add
    `google_play` / `app_store` URLs: every game page (old hand-written ones too) then shows store
-   buttons and, on wide screens, one QR code (`_includes/store.html`, drawn by `/assets/js/qrcode.js`,
+   buttons and, except on phones and touch devices, one QR code (`_includes/store.html`, drawn by `/assets/js/qrcode.js`,
    MIT, see `assets/js/qrcode-LICENSE.txt`). The QR points to `/Store/<slug>/indir/`
    (`_layouts/store-redirect.html`), which sends iPhone/iPad to the App Store, Android to Google Play
    and anything else to the game page; that URL never changes, so it is safe to print. A new game
