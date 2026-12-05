@@ -3,6 +3,9 @@
 (function () {
   'use strict';
   var API = 'https://wgcrjolzmyvdtunnypgs.supabase.co/functions/v1/tk-web';
+  // Sunucu adresi oyunla aynı yerden (mahalle/sunucu.json); taşınınca tek dosya değişir. Okunana kadar / okunamazsa varsayılan.
+  fetch('/mahalle/sunucu.json?t=' + Math.floor(Date.now() / 60000)).then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (j) { if (j && /^https:\/\//.test(j.url || '')) API = j.url.replace(/\/$/, '') + '/functions/v1/tk-web'; }).catch(function () {});
   var JETON = 'tk-jeton', MAIL = 'tk-mail';
 
   // --- yardımcılar -----------------------------------------------------------------------------

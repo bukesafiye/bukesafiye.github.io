@@ -105,8 +105,13 @@ Mahalle Patronu arkadaş daveti: bukesafiye.github.io/mahalle/davet/?k=KOD (oyun
       // Uygulama yüklüyse özel şema açar (WhatsApp içi tarayıcı Universal Link'i atlayınca)
       if (ios || android) { var u = $('uygulama'); u.href = 'mahallepatronu://davet?k=' + kod; u.hidden = false; }
       var web = $('oyna'); web.href = web.href.replace(/[?#].*$/, '') + '?davet=' + kod;
-      fetch(SB + '/rest/v1/rpc/davet_ad', { method: 'POST', headers: { apikey: KEY, Authorization: 'Bearer ' + KEY, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ p_kod: kod }) }).then(function (r) { return r.ok ? r.json() : null; }).then(function (ad) {
+      // Sunucu adresi oyunla aynı yerden (mahalle/sunucu.json; sunucu taşınınca tek dosya değişir). Okunamazsa yukarıdaki varsayılan.
+      fetch('/mahalle/sunucu.json?t=' + Math.floor(Date.now() / 60000)).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+        .then(function (j) {
+          if (j && /^https:\/\//.test(j.url || '') && j.anahtar) { SB = j.url.replace(/\/$/, ''); KEY = j.anahtar; }
+          return fetch(SB + '/rest/v1/rpc/davet_ad', { method: 'POST', headers: { apikey: KEY, Authorization: 'Bearer ' + KEY, 'Content-Type': 'application/json' },
+            body: JSON.stringify({ p_kod: kod }) });
+        }).then(function (r) { return r.ok ? r.json() : null; }).then(function (ad) {
           if (ad && typeof ad === 'string') { $('ad-tr').textContent = ad; $('ad-en').textContent = ad; }
         }).catch(function () {});
     })();

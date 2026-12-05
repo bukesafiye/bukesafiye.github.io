@@ -235,6 +235,9 @@ back_en: Home
     });
     // Kişi sayımı için tarayıcıya özel rastgele kimlik (çerez / parmak izi yok). Mail yalnız kişi kendisi yazdıysa bilinir.
     var API = 'https://wgcrjolzmyvdtunnypgs.supabase.co/functions/v1/tk-web';
+    // Sunucu adresi oyunla aynı yerden (mahalle/sunucu.json); taşınınca tek dosya değişir
+    fetch('/mahalle/sunucu.json?t=' + Math.floor(Date.now() / 60000)).then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) { if (j && /^https:\/\//.test(j.url || '')) API = j.url.replace(/\/$/, '') + '/functions/v1/tk-web'; }).catch(function () {});
     function sakla(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
     var ziyaretci = sakla('mg-ziyaretci');
     if (!ziyaretci || !/^[a-z0-9-]{8,64}$/.test(ziyaretci)) {
