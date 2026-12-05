@@ -8,7 +8,7 @@ back_en: Neighboss
 <div class="tr" markdown="1">
 # Gizlilik Politikası — Mahalle Patronu
 
-*Son güncelleme: 19 Kasım 2026*
+*Son güncelleme: 5 Aralık 2026*
 
 Mahalle Patronu, MiroGames tarafından geliştirilmiştir. Oyunda analiz aracı yoktur. Tek üçüncü taraf reklam hizmeti, yalnızca sen istediğinde açılan ödüllü reklamlardır (aşağıda). Kişisel verilerini satmayız.
 
@@ -24,6 +24,7 @@ Mahalle Patronu, MiroGames tarafından geliştirilmiştir. Oyunda analiz aracı 
 - Sıralama, ortak hal piyasası, ihale ve ortaklık kayıtları: skorların, alım-satım işlemlerin, tekliflerin.
 - Sohbet mesajların, parti üyeliğin ve başvuruların, oyların, kurduğun futbol kulübü, sponsorlukların. O an kaç oyuncunun çevrimiçi olduğu sayılır ama bu kayıt tutulmaz.
 - Sohbet, parti ve seçimler: Sohbet mesajları diğer oyuncular tarafından görülür. Hakaret ve gerçek siyasi parti ya da kişi adları otomatik olarak filtrelenir; şikâyet edilen mesajlar moderasyon için incelenir. Partiler ve seçimler tamamen kurgusaldır.
+- Güvenlik için IP adresi: Sunucuya bağlandığında IP adresin, oturumunu korumak için sunucu altyapısı tarafından işlenir. Hileyi (ör. çok sayıda hesap açıp oyun parası aktarmayı) önlemek için IP adresinin açık hâli değil, geri çevrilemeyen bir özeti hesabınla birlikte en çok 30 gün saklanır ve sonra silinir. Bu bilgi konum bulmak, reklam ya da başka bir amaçla kullanılmaz.
 
 Bu bilgiler yalnızca oyunun online özelliklerini çalıştırmak, hileyi önlemek ve moderasyon için kullanılır.
 
@@ -46,7 +47,7 @@ Oyun 13 yaşından küçük çocuklara yönelik değildir ve bilerek çocuklarda
 <div class="en" markdown="1">
 # Privacy Policy — Neighboss
 
-*Last updated: 19 November 2026*
+*Last updated: 5 December 2026*
 
 Neighboss (Mahalle Patronu) is made by MiroGames. The game has no analytics tools. The only third-party ad service is rewarded ads that open only when you ask for them (see below). We do not sell your personal data.
 
@@ -62,6 +63,7 @@ Neighboss (Mahalle Patronu) is made by MiroGames. The game has no analytics tool
 - Leaderboard, shared market, tender and partnership records: your scores, trades and bids.
 - Your chat messages, party membership and applications, votes, the football club you founded and your sponsorships. The number of players online right now is counted, but not stored.
 - Chat, parties and elections: Chat messages are visible to other players. Insults and the names of real political parties or people are filtered automatically; reported messages are reviewed for moderation. Parties and elections are entirely fictional.
+- IP address for security: When you connect, your IP address is processed by the server infrastructure to protect your session. To prevent cheating (e.g. creating many accounts to move game cash), a non-reversible digest of your IP address — never the address itself — is kept with your account for at most 30 days and then deleted. It is not used to locate you, for ads or for any other purpose.
 
 This information is used only to run the game's online features, prevent cheating and moderate.
 
