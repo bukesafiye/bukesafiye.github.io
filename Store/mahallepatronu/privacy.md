@@ -8,9 +8,9 @@ back_en: Neighboss
 <div class="tr" markdown="1">
 # Gizlilik Politikası — Mahalle Patronu
 
-*Son güncelleme: 5 Aralık 2026*
+*Son güncelleme: 10 Aralık 2026*
 
-Mahalle Patronu, MiroGames tarafından geliştirilmiştir. Oyunda analiz aracı yoktur. Tek üçüncü taraf reklam hizmeti, yalnızca sen istediğinde açılan ödüllü reklamlardır (aşağıda). Kişisel verilerini satmayız.
+Mahalle Patronu, MiroGames tarafından geliştirilmiştir. Oyunda analiz aracı yoktur. iPhone ve iPad sürümünde hiç reklam yoktur. Android sürümündeki tek üçüncü taraf reklam hizmeti, yalnızca sen istediğinde açılan ödüllü reklamlardır (aşağıda). Kişisel verilerini satmayız.
 
 **Cihazında tutulanlar:** Dükkânın, kasan, stokların, şubelerin, açtığın şehirler, mahalledeki takma adın, ses, müzik, titreşim ve dil tercihlerin ile oy için verdiğin yaş onayı cihazında saklanır. Oyunu internetsiz de oynayabilirsin; bu durumda hiçbir veri sunucularımıza gitmez. Uygulamayı sildiğinde bu veriler de silinir.
 
@@ -28,9 +28,9 @@ Mahalle Patronu, MiroGames tarafından geliştirilmiştir. Oyunda analiz aracı 
 
 Bu bilgiler yalnızca oyunun online özelliklerini çalıştırmak, hileyi önlemek ve moderasyon için kullanılır.
 
-**Ödüllü reklamlar (isteğe bağlı):** Bir ödül için "Reklam izle"ye dokunursan Google AdMob reklam gösterir. AdMob bunun için cihazın reklam kimliği gibi bilgileri Google'ın gizlilik politikasına göre işler ([policies.google.com/privacy](https://policies.google.com/privacy)). İlk reklamdan önce, gerekiyorsa Google'ın onay penceresi ve iPhone'da Apple'ın izleme izni sorusu çıkar; izin vermezsen reklamlar kişiselleştirilmez. Reklam izlemek zorunlu değildir; Reklamsız paket alırsan hiç reklam gösterilmez. Onay tercihini *Ayarlar*'dan değiştirebilirsin.
+**Ödüllü reklamlar (isteğe bağlı, yalnız Android):** iPhone ve iPad sürümünde reklam gösterilmez; reklam kimliği okunmaz ve izleme izni istenmez, ödüller tek dokunuşla verilir. Android'de bir ödül için "Reklam izle"ye dokunursan Google AdMob reklam gösterir. AdMob bunun için cihazın reklam kimliği gibi bilgileri Google'ın gizlilik politikasına göre işler ([policies.google.com/privacy](https://policies.google.com/privacy)). İlk reklamdan önce, gerekiyorsa Google'ın onay penceresi çıkar; izin vermezsen reklamlar kişiselleştirilmez. Reklam izlemek zorunlu değildir; Reklamsız paket alırsan hiç reklam gösterilmez. Onay tercihini *Ayarlar*'dan değiştirebilirsin.
 
-**Satın almalar:** İstanbul ücretsizdir; diğer şehirler tek tek ya da "Tüm şehirler" paketiyle açılır. Ayrıca oyun parası paketleri, Reklamsız paket ve süsler satın alınabilir. Ödeme tamamen App Store ya da Google Play tarafından yapılır; kart bilgilerin bize hiçbir zaman gelmez. Satın almanın geçerli olduğunu doğrulamak için yalnızca mağazanın verdiği satın alma makbuzu ve ürün kimliği sunucumuzda kontrol edilir ve hesabına kaydedilir.
+**Satın almalar:** İstanbul ücretsizdir; diğer şehirler tek tek ya da "Tüm şehirler" paketiyle açılır. Ayrıca oyun parası paketleri, süreli paketler, isim ve boşanma kartları, süsler ve sunucu destek paketi satın alınabilir; Reklamsız paket yalnız Android'dedir. Ödeme tamamen App Store ya da Google Play tarafından yapılır; kart bilgilerin bize hiçbir zaman gelmez. Satın almanın geçerli olduğunu doğrulamak için yalnızca mağazanın verdiği satın alma makbuzu ve ürün kimliği sunucumuzda kontrol edilir ve hesabına kaydedilir.
 
 **Güncelleme ve puanlama:** Oyun açılışta yeni sürüm olup olmadığını mağazaya sorar. Bu sorguda yalnızca uygulamanın kimliği ve cihazın ülke kodu gider. Uygun bir anda mağazanın kendi puanlama penceresi gösterilebilir.
 
@@ -47,9 +47,9 @@ Oyun 13 yaşından küçük çocuklara yönelik değildir ve bilerek çocuklarda
 <div class="en" markdown="1">
 # Privacy Policy — Neighboss
 
-*Last updated: 5 December 2026*
+*Last updated: 10 December 2026*
 
-Neighboss (Mahalle Patronu) is made by MiroGames. The game has no analytics tools. The only third-party ad service is rewarded ads that open only when you ask for them (see below). We do not sell your personal data.
+Neighboss (Mahalle Patronu) is made by MiroGames. The game has no analytics tools. The iPhone and iPad version has no ads at all. On Android, the only third-party ad service is rewarded ads that open only when you ask for them (see below). We do not sell your personal data.
 
 **Stored on your device:** Your shop, cash, stock, branches, unlocked cities, your neighbourhood nickname, your sound, music, vibration and language settings and the age confirmation you give before voting are stored on your device. You can also play offline; in that case no data reaches our servers. Uninstalling the app deletes this data.
 
@@ -67,9 +67,9 @@ Neighboss (Mahalle Patronu) is made by MiroGames. The game has no analytics tool
 
 This information is used only to run the game's online features, prevent cheating and moderate.
 
-**Rewarded ads (optional):** If you tap "Watch ad" for a reward, Google AdMob shows the ad. To do so AdMob processes information such as your device's advertising ID under Google's privacy policy ([policies.google.com/privacy](https://policies.google.com/privacy)). Before the first ad, Google's consent form and, on iPhone, Apple's tracking prompt may appear; if you decline, ads are not personalised. Watching ads is never required; with the Ad-free pack no ads are shown. You can change your consent choice in *Settings*.
+**Rewarded ads (optional, Android only):** The iPhone and iPad version shows no ads; it does not read the advertising identifier or ask for tracking permission, and rewards are given with one tap. On Android, if you tap "Watch ad" for a reward, Google AdMob shows the ad. To do so AdMob processes information such as your device's advertising ID under Google's privacy policy ([policies.google.com/privacy](https://policies.google.com/privacy)). Before the first ad, Google's consent form may appear; if you decline, ads are not personalised. Watching ads is never required; with the Ad-free pack no ads are shown. You can change your consent choice in *Settings*.
 
-**Purchases:** Istanbul is free; other cities are unlocked one by one or with the "All cities" pack. Game cash packs, the Ad-free pack and decorations can also be bought. Payment is handled entirely by the App Store or Google Play; your card details never reach us. To confirm a purchase is valid, only the store's purchase receipt and product identifier are checked on our server and saved to your account.
+**Purchases:** Istanbul is free; other cities are unlocked one by one or with the "All cities" pack. Game cash packs, timed boosts, name and divorce cards, decorations and the server support pack can also be bought; the Ad-free pack is Android only. Payment is handled entirely by the App Store or Google Play; your card details never reach us. To confirm a purchase is valid, only the store's purchase receipt and product identifier are checked on our server and saved to your account.
 
 **Updates and ratings:** When it starts, the game asks the store whether a newer version exists. Only the app's identifier and your device's country code are sent. At a suitable moment the store's own rating prompt may appear.
 
