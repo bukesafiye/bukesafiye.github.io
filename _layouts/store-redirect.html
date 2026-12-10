@@ -9,7 +9,7 @@ GitHub Pages can't redirect on the server, so the script below does it.
 {%- assign g = site.data.games | concat: site.data.apps | where: 'slug', page.game | first -%}
 {%- assign home = '/Store/' | append: g.slug | append: '/' | relative_url -%}
 <!doctype html>
-<html lang="tr" data-lang="tr">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -43,7 +43,8 @@ GitHub Pages can't redirect on the server, so the script below does it.
       function go() { if (!gone) { gone = true; location.replace(target); } }
       gtag('event', 'store_redirect', { game: {{ g.slug | jsonify }}, store: store, transport_type: 'beacon', event_callback: go });
       setTimeout(go, 800);
-      var lang = (navigator.language || 'tr').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
+      var lang = null; try { lang = localStorage.getItem('mg-lang'); } catch (e) {}
+      if (lang !== 'tr' && lang !== 'en') lang = 'en';
       document.documentElement.setAttribute('data-lang', lang);
       document.documentElement.lang = lang;
     })();

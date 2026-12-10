@@ -3,7 +3,7 @@
 {%- if page.game %}{% assign game = all_items | where: 'slug', page.game | first %}{% endif -%}
 {%- assign theme = page.theme | default: page.game | default: 'studio' -%}
 <!doctype html>
-<html lang="tr" data-lang="tr">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -40,7 +40,7 @@
     (function () {
       var lang = null;
       try { lang = localStorage.getItem('mg-lang'); } catch (e) {}
-      if (lang !== 'tr' && lang !== 'en') lang = (navigator.language || 'tr').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
+      if (lang !== 'tr' && lang !== 'en') lang = 'en';   // varsayılan İngilizce; seçilen dil (mg-lang) hatırlanır
       document.documentElement.setAttribute('data-lang', lang);
       document.documentElement.lang = lang;
     })();

@@ -14,7 +14,7 @@ Mahalle Patronu arkadaş daveti: bukesafiye.github.io/mahalle/davet/?k=KOD (oyun
 {%- assign g = site.data.games | where: 'slug', 'mahallepatronu' | first -%}
 {%- assign gorsel = '/assets/img/mahallepatronu-paylas.jpg' | absolute_url -%}
 <!doctype html>
-<html lang="tr" data-lang="tr">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -91,7 +91,8 @@ Mahalle Patronu arkadaş daveti: bukesafiye.github.io/mahalle/davet/?k=KOD (oyun
       var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
       var android = /Android/i.test(ua);
       var $ = function (id) { return document.getElementById(id); };
-      var lang = (navigator.language || 'tr').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
+      var lang = null; try { lang = localStorage.getItem('mg-lang'); } catch (e) {}
+      if (lang !== 'tr' && lang !== 'en') lang = 'en';
       document.documentElement.setAttribute('data-lang', lang); document.documentElement.lang = lang;
       var kod = (new URLSearchParams(location.search).get('k') || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
       if (ios) $('ios') && ($('ios').hidden = false);

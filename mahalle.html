@@ -13,7 +13,7 @@ Twitter önizlemesi: summary_large_image + assets/img/mahallepatronu-paylas.jpg 
 {%- assign g = site.data.games | where: 'slug', 'mahallepatronu' | first -%}
 {%- assign gorsel = '/assets/img/mahallepatronu-paylas.jpg' | absolute_url -%}
 <!doctype html>
-<html lang="tr" data-lang="tr">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -89,7 +89,8 @@ Twitter önizlemesi: summary_large_image + assets/img/mahallepatronu-paylas.jpg 
       var goster = function (id) { var el = document.getElementById(id); if (el) el.hidden = false; };
       if (ios) { goster('ios'); goster('ios-not'); }
       if (android) { goster('android'); goster('android-not'); }
-      var lang = (navigator.language || 'tr').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
+      var lang = null; try { lang = localStorage.getItem('mg-lang'); } catch (e) {}
+      if (lang !== 'tr' && lang !== 'en') lang = 'en';
       document.documentElement.setAttribute('data-lang', lang);
       document.documentElement.lang = lang;
     })();
