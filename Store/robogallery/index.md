@@ -24,7 +24,7 @@ features:
   - title: { tr: "Vitrinler ve ziyaretçiler", en: "Showcases and visitors" }
     text: { tr: "Vitrinlerini doldur, bilet geliri kazan, yeni vitrinler aç; yardımcın senin yerine kırsın.", en: "Fill your showcases, earn ticket income, open new ones and let your helper break things for you." }
   - title: { tr: "Görevler ve market", en: "Missions and market" }
-    text: { tr: "Günlük görevler, başarımlar, market ve takas; reklam ve uygulama içi satın alma yok.", en: "Daily missions, achievements, market and trading; no ads and no in-app purchases." }
+    text: { tr: "Günlük görevler, başarımlar, market ve takas; reklam yok. Android'de isteğe bağlı Atölye Kasası.", en: "Daily missions, achievements, market and trading; no ads. Optional Workshop Till on Android." }
 # assets/img/shots/robogallery-tr-01.jpg ... robogallery-en-04.jpg (540x960); the first is shown in the phone frame
 shots: ["01", "02", "03", "04"]
 genre: { tr: "Simülasyon · Koleksiyon", en: "Simulation · Collection" }
