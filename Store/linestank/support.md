@@ -27,7 +27,11 @@ Soru, hata ya da önerilerin için **[bukesafiye@gmail.com](mailto:bukesafiye@gm
 
 **Dili nasıl değiştiririm?** Sağ üstteki ⚙️ Ayarlar'a dokun, **Dil** bölümünden Türkçe veya English seç. Ses, müzik ve titreşim de buradadır.
 
-**İnternet gerekiyor mu?** Hayır, LineStank tamamen çevrimdışı oynanır.
+**İnternet gerekiyor mu?** Oynamak için hayır, LineStank tamamen çevrimdışı oynanır. Yalnızca Android'deki Mağaza'dan satın alırken Google Play'e bağlanmak gerekir.
+
+**Mağaza'da ne var?** İsteğe bağlı, tek seferlik paketler: Komutan Paketi (tüm madalya kazancı kalıcı ×1,5 ve görünüm), Cehennem ve Siber paketleri (görünümler) ve Destek Paketi. Abonelik yok, oyunun tamamı ücretsiz. Aldığın paket tüm tanklarına hemen kuşanılır; Görünüm'den değiştirebilirsin.
+
+**Aldığım paket görünmüyor ya da yeni telefona geçtim.** Aynı Google hesabıyla girip ⚙️ Ayarlar → **Satın alımları geri yükle**'ye dokun. Ödeme ve iade işlemleri Google Play üzerinden yapılır.
 </div>
 
 <div class="en" markdown="1">
@@ -51,5 +55,9 @@ Questions, bugs or ideas? Write to **[bukesafiye@gmail.com](mailto:bukesafiye@gm
 
 **How do I change the language?** Tap ⚙️ Settings at the top right and pick English or Türkçe under **Language**. Sound, music and vibration are there too.
 
-**Do I need the internet?** No, LineStank plays fully offline.
+**Do I need the internet?** Not to play; LineStank plays fully offline. Only buying from the Shop on Android needs a connection to Google Play.
+
+**What is in the Shop?** Optional one-time packs: the Commander Pack (all medal earnings ×1.5 for good, plus looks), the Inferno and Cyber packs (looks) and the Support Pack. No subscriptions; the whole game is free. A pack you buy is worn by all your tanks right away; you can change it in Looks.
+
+**A pack I bought is missing, or I moved to a new phone.** Sign in with the same Google account and tap ⚙️ Settings → **Restore purchases**. Payments and refunds are handled by Google Play.
 </div>
