@@ -13,7 +13,7 @@ back_en: Kafamatik
 ## Bir bakışta
 
 - 🧠 Kafamatik'in bütün bulmacaları (Günün Bulmacası, Kafamatik Yolu ve Sonsuz Mod dahil) **telefonunda, internetsiz** üretilir ve çözülür.
-- 📺 Android'de isteğe bağlı **ödüllü reklamlar** ve menü ekranlarında küçük bir **banner** vardır; reklamları Google AdMob gösterir. Oyun sırasında reklam çıkmaz.
+- 📺 Android'de isteğe bağlı **ödüllü reklamlar** vardır; reklamları Google AdMob gösterir. Oyun sırasında reklam çıkmaz.
 - 🚫 Kendi analiz, takip ve hesap sistemimiz **yoktur**.
 - 🛒 Android'de isteğe bağlı **Yıldız Dükkânı** vardır; ödemeyi tamamen Google Play yapar. iPhone ve iPad sürümünde satın alma yoktur.
 - 📱 İlerlemen ve ayarların **yalnızca cihazında** durur; MiroGames'in bunları topladığı bir sunucu yoktur.
@@ -37,10 +37,7 @@ Android sürümündeki *Yıldız Dükkânı*'ndan yıldız paketleri, *Sınırs�
 
 ## Reklamlar (yalnızca Android, isteğe bağlı)
 
-Android sürümünde iki tür reklam bulunur:
-
-- **Ödüllü reklam:** Yalnızca sen "Reklam izle" dersen açılır; karşılığında yıldız ya da ipucu kazanırsın. Günlük sınırı vardır. Oyun sırasında kendiliğinden reklam çıkmaz.
-- **Banner:** Yalnızca menü ekranlarında, ekranın üstünde küçük bir alandır. Destek Paketi sahiplerine gösterilmez.
+Android sürümünde yalnızca **ödüllü reklamlar** bulunur. Bunlar yalnızca sen "Reklam izle" dersen açılır; karşılığında yıldız ya da ipucu kazanırsın. Günlük sınırı vardır. Oyun sırasında kendiliğinden reklam çıkmaz.
 
 Reklamları **Google AdMob** gösterir. Bunun için AdMob; reklam kimliğini, IP adresinden kabaca bir konumu ve cihaz ile uygulama bilgilerini işler. Bu veriler Google'a gider ve [Google Gizlilik Politikası](https://policies.google.com/privacy) ile [Google reklam politikaları](https://policies.google.com/technologies/ads) kapsamındadır. MiroGames bu verileri kendi sunucusunda tutmaz ve kendi reklam takibini yapmaz.
 
@@ -77,7 +74,7 @@ Bu not değişirse yeni hâli bu sayfada yayınlanır. Öneri, hata bildirimi ya
 ## At a glance
 
 - 🧠 Every Kafamatik puzzle (including the Daily Puzzle, Daily Workout and Endless mode) is generated and solved **on your phone, offline**.
-- 📺 On Android there are optional **rewarded ads** and a small **banner** on menu screens; Google AdMob serves the ads. No ads appear during play.
+- 📺 On Android there are optional **rewarded ads**; Google AdMob serves them. No ads appear during play.
 - 🚫 We have no analytics, tracking or accounts of our own.
 - 🛒 On Android there is an optional **Star Shop**; payment is handled entirely by Google Play. The iPhone and iPad version has no purchases.
 - 📱 Your progress and settings stay **on your device only**; MiroGames has no server that collects them.
@@ -101,10 +98,7 @@ In the Android version's *Star Shop* you can buy star packs, *Unlimited Hints* a
 
 ## Ads (Android only, optional)
 
-The Android version has two kinds of ads:
-
-- **Rewarded ads:** They open only when you choose "Watch an ad", and you earn stars or hints in return. There is a daily limit. No ads pop up during play.
-- **Banner:** A small strip at the top of menu screens only. It is not shown to Supporter Pack owners.
+The Android version has **rewarded ads** only. They open only when you choose "Watch an ad", and you earn stars or hints in return. There is a daily limit. No ads pop up during play.
 
 Google AdMob serves the ads. To do this, AdMob processes your advertising ID, an approximate location derived from your IP address, and device and app information. This data goes to Google and is subject to the [Google Privacy Policy](https://policies.google.com/privacy) and [Google's advertising policies](https://policies.google.com/technologies/ads). MiroGames does not keep this data on its own servers and does not run its own ad tracking.
 
