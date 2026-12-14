@@ -8,9 +8,9 @@ back_en: Neighboss
 <div class="tr" markdown="1">
 # Gizlilik Politikası — Mahalle Patronu
 
-*Son güncelleme: 10 Aralık 2026*
+*Son güncelleme: 14 Aralık 2026*
 
-Mahalle Patronu, MiroGames tarafından geliştirilmiştir. Oyunda analiz aracı yoktur. iPhone ve iPad sürümünde hiç reklam yoktur. Android sürümündeki tek üçüncü taraf reklam hizmeti, yalnızca sen istediğinde açılan ödüllü reklamlardır (aşağıda). Kişisel verilerini satmayız.
+Mahalle Patronu, MiroGames tarafından geliştirilmiştir. Oyunda oyun içi davranışını izleyen bir analiz aracı yoktur. iPhone ve iPad sürümünde hiç reklam ve üçüncü taraf reklam hizmeti yoktur. Android sürümünde iki üçüncü taraf reklam hizmeti vardır: yalnızca sen istediğinde açılan ödüllü reklamlar (Google AdMob) ve reklamlarımızın kaç kurulum getirdiğini ölçen Meta (aşağıda). Kişisel verilerini satmayız.
 
 **Cihazında tutulanlar:** Dükkânın, kasan, stokların, şubelerin, açtığın şehirler, mahalledeki takma adın, ses, müzik, titreşim ve dil tercihlerin ile oy için verdiğin yaş onayı cihazında saklanır. Oyunu internetsiz de oynayabilirsin; bu durumda hiçbir veri sunucularımıza gitmez. Uygulamayı sildiğinde bu veriler de silinir.
 
@@ -30,6 +30,8 @@ Bu bilgiler yalnızca oyunun online özelliklerini çalıştırmak, hileyi önle
 
 **Ödüllü reklamlar (isteğe bağlı, yalnız Android):** iPhone ve iPad sürümünde reklam gösterilmez; reklam kimliği okunmaz ve izleme izni istenmez, ödüller tek dokunuşla verilir. Android'de bir ödül için "Reklam izle"ye dokunursan Google AdMob reklam gösterir. AdMob bunun için cihazın reklam kimliği gibi bilgileri Google'ın gizlilik politikasına göre işler ([policies.google.com/privacy](https://policies.google.com/privacy)). İlk reklamdan önce, gerekiyorsa Google'ın onay penceresi çıkar; izin vermezsen reklamlar kişiselleştirilmez. Reklam izlemek zorunlu değildir; Reklamsız paket alırsan hiç reklam gösterilmez. Onay tercihini *Ayarlar*'dan değiştirebilirsin.
 
+**Reklam ölçümü — Meta (yalnız Android):** MiroGames, oyunun reklamlarını Facebook ve Instagram'da yayınlar. Bu reklamların işe yarayıp yaramadığını ölçmek için Android sürümünde Meta Platforms'un (Facebook) uygulama olayları kiti bulunur. Bu kit yalnızca oyunun yüklendiğini ve açıldığını Meta'ya bildirir; bununla birlikte cihazın reklam kimliği, cihaz modeli, işletim sistemi, dil, uygulama sürümü ve IP adresi gibi teknik bilgiler gider. Oyunda ne yaptığın, takma adın, mesajların, satın almaların ya da hesap bilgilerin Meta'ya gönderilmez. Oyunda Facebook ile giriş yoktur ve oyun Facebook hesabına erişmez. Meta bu bilgileri kendi gizlilik politikasına göre işler ([facebook.com/privacy/policy](https://www.facebook.com/privacy/policy)). Reklam kimliğini Android'de *Ayarlar → Gizlilik → Reklamlar* bölümünden sıfırlayabilir ya da silebilirsin; o zaman reklam kimliğin Meta'ya gitmez. iPhone ve iPad sürümünde Meta kiti yoktur.
+
 **Satın almalar:** İstanbul ücretsizdir; diğer şehirler tek tek ya da "Tüm şehirler" paketiyle açılır. Ayrıca oyun parası paketleri, süreli paketler, isim ve boşanma kartları, süsler ve sunucu destek paketi satın alınabilir; Reklamsız paket yalnız Android'dedir. Ödeme tamamen App Store ya da Google Play tarafından yapılır; kart bilgilerin bize hiçbir zaman gelmez. Satın almanın geçerli olduğunu doğrulamak için yalnızca mağazanın verdiği satın alma makbuzu ve ürün kimliği sunucumuzda kontrol edilir ve hesabına kaydedilir.
 
 **Güncelleme ve puanlama:** Oyun açılışta yeni sürüm olup olmadığını mağazaya sorar. Bu sorguda yalnızca uygulamanın kimliği ve cihazın ülke kodu gider. Uygun bir anda mağazanın kendi puanlama penceresi gösterilebilir.
@@ -47,9 +49,9 @@ Oyun 13 yaşından küçük çocuklara yönelik değildir ve bilerek çocuklarda
 <div class="en" markdown="1">
 # Privacy Policy — Neighboss
 
-*Last updated: 10 December 2026*
+*Last updated: 14 December 2026*
 
-Neighboss (Mahalle Patronu) is made by MiroGames. The game has no analytics tools. The iPhone and iPad version has no ads at all. On Android, the only third-party ad service is rewarded ads that open only when you ask for them (see below). We do not sell your personal data.
+Neighboss (Mahalle Patronu) is made by MiroGames. The game has no analytics tools that track what you do in the game. The iPhone and iPad version has no ads and no third-party ad services at all. On Android there are two third-party ad services: rewarded ads that open only when you ask for them (Google AdMob), and Meta, which measures how many installs our ads bring (see below). We do not sell your personal data.
 
 **Stored on your device:** Your shop, cash, stock, branches, unlocked cities, your neighbourhood nickname, your sound, music, vibration and language settings and the age confirmation you give before voting are stored on your device. You can also play offline; in that case no data reaches our servers. Uninstalling the app deletes this data.
 
@@ -68,6 +70,8 @@ Neighboss (Mahalle Patronu) is made by MiroGames. The game has no analytics tool
 This information is used only to run the game's online features, prevent cheating and moderate.
 
 **Rewarded ads (optional, Android only):** The iPhone and iPad version shows no ads; it does not read the advertising identifier or ask for tracking permission, and rewards are given with one tap. On Android, if you tap "Watch ad" for a reward, Google AdMob shows the ad. To do so AdMob processes information such as your device's advertising ID under Google's privacy policy ([policies.google.com/privacy](https://policies.google.com/privacy)). Before the first ad, Google's consent form may appear; if you decline, ads are not personalised. Watching ads is never required; with the Ad-free pack no ads are shown. You can change your consent choice in *Settings*.
+
+**Ad measurement — Meta (Android only):** MiroGames runs ads for the game on Facebook and Instagram. To measure whether these ads work, the Android version includes Meta Platforms' (Facebook) app events kit. It only tells Meta that the game was installed and opened; technical details such as your device's advertising ID, device model, operating system, language, app version and IP address are sent with it. What you do in the game, your nickname, messages, purchases and account details are not sent to Meta. There is no Facebook login in the game and it does not access your Facebook account. Meta processes this information under its own privacy policy ([facebook.com/privacy/policy](https://www.facebook.com/privacy/policy)). On Android you can reset or delete your advertising ID under *Settings → Privacy → Ads*; your advertising ID is then not sent to Meta. The iPhone and iPad version does not include the Meta kit.
 
 **Purchases:** Istanbul is free; other cities are unlocked one by one or with the "All cities" pack. Game cash packs, timed boosts, name and divorce cards, decorations and the server support pack can also be bought; the Ad-free pack is Android only. Payment is handled entirely by the App Store or Google Play; your card details never reach us. To confirm a purchase is valid, only the store's purchase receipt and product identifier are checked on our server and saved to your account.
 
