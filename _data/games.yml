@@ -208,7 +208,7 @@
   summary:
     tr: "Bir İstanbul apartmanının yöneticisi ol: komşuların dertlerini kart kaydırarak çöz, iyi yönettikçe yan apartmanlar seni yönetici seçsin, ofisini büyüt."
     en: "Become the manager of an Istanbul apartment building: swipe to solve your neighbors' problems, win over the buildings next door, and grow your office."
-  status: { tr: "Yakında", en: "Coming soon" }
+  status: { tr: "Google Play'de · App Store yakında", en: "On Google Play · App Store coming soon" }
   chips:
     - { tr: "Kart kaydırma", en: "Swipe cards" }
     - { tr: "Yönetim", en: "Management" }
@@ -220,5 +220,5 @@
   icon: /assets/img/apartman-simulatoru-icon.png
   logo: { tr: /assets/img/apartman-simulatoru-logo-tr.webp, en: /assets/img/apartman-simulatoru-logo-en.webp }
   testflight: https://testflight.apple.com/join/Vnvee9u5
-  play_test: com.mirogames.apartmansimulator
+  google_play: https://play.google.com/store/apps/details?id=com.mirogames.apartmansimulator
   beta: 2.5   # iOS'ta Kafamatik (2) ile Dedektif (3) arası; Android test sütununda Mahalle'den sonra

@@ -11,7 +11,7 @@ chips:
   - { tr: "Yönetim", en: "Management" }
   - { tr: "Çevrimdışı", en: "Offline" }
   - { tr: "TR · EN", en: "TR · EN" }
-# Store links go in _data/games.yml (google_play: https://play.google.com/store/apps/details?id=com.mirogames.apartmanyoneticisi, app_store: ...)
+# Store links go in _data/games.yml (google_play / app_store)
 features_title: { tr: "Kapıcıdan yönetim şirketine", en: "From one building to a management company" }
 features:
   - title: { tr: "Kaydır, karar ver", en: "Swipe to decide" }
