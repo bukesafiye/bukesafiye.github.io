@@ -8,7 +8,7 @@ back_en: Neighboss
 <div class="tr" markdown="1">
 # Gizlilik Politikası — Mahalle Patronu
 
-*Son güncelleme: 14 Aralık 2026*
+*Son güncelleme: 17 Aralık 2026*
 
 Mahalle Patronu, MiroGames tarafından geliştirilmiştir. Oyunda oyun içi davranışını izleyen bir analiz aracı yoktur. iPhone ve iPad sürümünde hiç reklam ve üçüncü taraf reklam hizmeti yoktur. Android sürümünde iki üçüncü taraf reklam hizmeti vardır: yalnızca sen istediğinde açılan ödüllü reklamlar (Google AdMob) ve reklamlarımızın kaç kurulum getirdiğini ölçen Meta (aşağıda). Kişisel verilerini satmayız.
 
@@ -20,11 +20,12 @@ Mahalle Patronu, MiroGames tarafından geliştirilmiştir. Oyunda oyun içi davr
 
 - Hesap kimliği; Apple, Google ya da e-postayla girdiysen ve paylaşmayı seçtiysen e-posta adresin. Apple'da e-postanı gizleyebilirsin.
 - Oyunda seçtiğin takma ad ve dükkân adı.
-- Bulut kaydın: oyun ilerlemen, böylece cihaz değiştirdiğinde kaldığın yerden devam edebilirsin. Kaydın yanında oynadığın cihazın türü de tutulur (platform, marka ve model, işletim sistemi ve uygulama sürümü; ör. "android · Xiaomi 2502FRA65G · 16 · v1.0.12"): hataları cihaza göre bulmak ve destek vermek için. Telefon numarası, IMEI gibi cihaz kimlikleri alınmaz.
+- Bulut kaydın: oyun ilerlemen, böylece cihaz değiştirdiğinde kaldığın yerden devam edebilirsin. Kaydın yanında oynadığın cihazın türü de tutulur (platform, marka ve model, işletim sistemi ve uygulama sürümü; ör. "android · Xiaomi 2502FRA65G · 16 · v1.0.12"): hataları cihaza göre bulmak ve destek vermek için. Telefon numarası, IMEI gibi donanım kimlikleri alınmaz.
 - Sıralama, ortak hal piyasası, ihale ve ortaklık kayıtları: skorların, alım-satım işlemlerin, tekliflerin.
 - Sohbet mesajların, parti üyeliğin ve başvuruların, oyların, kurduğun futbol kulübü, sponsorlukların. O an kaç oyuncunun çevrimiçi olduğu sayılır ama bu kayıt tutulmaz.
-- Sohbet, parti ve seçimler: Sohbet mesajları diğer oyuncular tarafından görülür. Hakaret ve gerçek siyasi parti ya da kişi adları otomatik olarak filtrelenir; şikâyet edilen mesajlar moderasyon için incelenir. Partiler ve seçimler tamamen kurgusaldır.
+- Sohbet, parti ve seçimler: Sohbet mesajları diğer oyuncular tarafından görülür. Hakaret ve gerçek siyasi parti ya da kişi adları otomatik olarak filtrelenir; şikâyet edilen mesajlar moderasyon için incelenir. Filtreye takılan (maskelenen ya da reddedilen) mesajların orijinal metni, kötüye kullanımı incelemek için yalnızca sunucuda saklanır ve diğer oyunculara gösterilmez. Partiler ve seçimler tamamen kurgusaldır.
 - Güvenlik için IP adresi: Sunucuya bağlandığında IP adresin, oturumunu korumak için sunucu altyapısı tarafından işlenir. Hileyi (ör. çok sayıda hesap açıp oyun parası aktarmayı) önlemek için IP adresinin açık hâli değil, geri çevrilemeyen bir özeti hesabınla birlikte en çok 30 gün saklanır ve sonra silinir. Bu bilgi konum bulmak, reklam ya da başka bir amaçla kullanılmaz.
+- Güvenlik için cihaz kimliği (yalnız Android): Kapatılan hileci hesapların yeni hesapla geri dönmesini önlemek için Android cihaz kimliğinin (ANDROID_ID) açık hâli değil, geri çevrilemeyen şifreli bir özeti hesabınla birlikte saklanır. Bu özet yalnızca hile ve kötüye kullanımı önlemek için kullanılır; reklam için kullanılmaz ve kimseyle paylaşılmaz.
 
 Bu bilgiler yalnızca oyunun online özelliklerini çalıştırmak, hileyi önlemek ve moderasyon için kullanılır.
 
@@ -49,7 +50,7 @@ Oyun 13 yaşından küçük çocuklara yönelik değildir ve bilerek çocuklarda
 <div class="en" markdown="1">
 # Privacy Policy — Neighboss
 
-*Last updated: 14 December 2026*
+*Last updated: 17 December 2026*
 
 Neighboss (Mahalle Patronu) is made by MiroGames. The game has no analytics tools that track what you do in the game. The iPhone and iPad version has no ads and no third-party ad services at all. On Android there are two third-party ad services: rewarded ads that open only when you ask for them (Google AdMob), and Meta, which measures how many installs our ads bring (see below). We do not sell your personal data.
 
@@ -61,11 +62,12 @@ Neighboss (Mahalle Patronu) is made by MiroGames. The game has no analytics tool
 
 - Your account identifier and, if you signed in with Apple, Google or email and chose to share it, your email address. With Apple you can hide your email.
 - The nickname and shop name you choose in the game.
-- Your cloud save: your game progress, so you can continue on another device. Alongside it we keep the type of device you play on (platform, brand and model, operating system and app version, e.g. "android · Xiaomi 2502FRA65G · 16 · v1.0.12") to track down device-specific bugs and help you. No device identifiers such as phone number or IMEI are collected.
+- Your cloud save: your game progress, so you can continue on another device. Alongside it we keep the type of device you play on (platform, brand and model, operating system and app version, e.g. "android · Xiaomi 2502FRA65G · 16 · v1.0.12") to track down device-specific bugs and help you. No hardware identifiers such as phone number or IMEI are collected.
 - Leaderboard, shared market, tender and partnership records: your scores, trades and bids.
 - Your chat messages, party membership and applications, votes, the football club you founded and your sponsorships. The number of players online right now is counted, but not stored.
-- Chat, parties and elections: Chat messages are visible to other players. Insults and the names of real political parties or people are filtered automatically; reported messages are reviewed for moderation. Parties and elections are entirely fictional.
+- Chat, parties and elections: Chat messages are visible to other players. Insults and the names of real political parties or people are filtered automatically; reported messages are reviewed for moderation. The original text of messages caught by the filter (masked or rejected) is kept only on our server to investigate abuse and is never shown to other players. Parties and elections are entirely fictional.
 - IP address for security: When you connect, your IP address is processed by the server infrastructure to protect your session. To prevent cheating (e.g. creating many accounts to move game cash), a non-reversible digest of your IP address — never the address itself — is kept with your account for at most 30 days and then deleted. It is not used to locate you, for ads or for any other purpose.
+- Device identifier for security (Android only): To stop banned cheating accounts from coming back with new accounts, a non-reversible hashed digest of your Android device ID (ANDROID_ID) — never the ID itself — is kept with your account. It is used only to prevent cheating and abuse; it is not used for ads and is not shared with anyone.
 
 This information is used only to run the game's online features, prevent cheating and moderate.
 
