@@ -183,8 +183,8 @@
   name: { tr: "Mahalle Patronu", en: "Neighboss" }
   tagline: { tr: "Tezgâhtan şehir zincirine", en: "From market stall to city chain" }
   summary:
-    tr: "Seyyar tezgâhla başla, dükkân aç, şube kur, mahallenin patronu ol. 20'den fazla meslek, 40 şehir; ortak hal piyasası, ihale ve sohbet."
-    en: "Start with a market stall, open shops, add branches and become the boss of the neighbourhood. 20+ trades, 40 cities; a shared market, tenders and chat."
+    tr: "Seyyar tezgâhla başla, dükkân aç, şube kur, mahallenin patronu ol. 20'den fazla meslek, 81 şehir; ortak hal piyasası, ihale ve sohbet."
+    en: "Start with a market stall, open shops, add branches and become the boss of the neighbourhood. 20+ trades, 81 cities; a shared market, tenders and chat."
   status: { tr: "Google Play'de · App Store yakında", en: "On Google Play · App Store coming soon" }
   chips:
     - { tr: "Simülasyon", en: "Simulation" }
@@ -197,6 +197,7 @@
   icon: /assets/img/mahallepatronu-icon.png
   logo: { tr: /assets/img/mahallepatronu-logo-tr.webp, en: /assets/img/mahallepatronu-logo-en.webp }
   testflight: https://testflight.apple.com/join/9nTwMHXt
+  testflight_hidden: true   # oyun sayfasında TestFlight düğmesi yok (App Store incelemesi); /indir/ ve /mahalle/ kullanır
   web: https://mahallepatronu.vercel.app/   # tarayıcıda oynanır (paylaşım sayfası /mahalle/)
   google_play: https://play.google.com/store/apps/details?id=com.mirogames.mahallepatronu
   beta: 0

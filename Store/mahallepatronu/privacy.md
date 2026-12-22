@@ -8,7 +8,7 @@ back_en: Neighboss
 <div class="tr" markdown="1">
 # Gizlilik Politikası — Mahalle Patronu
 
-*Son güncelleme: 21 Aralık 2026*
+*Son güncelleme: 22 Aralık 2026*
 
 Mahalle Patronu, MiroGames tarafından geliştirilmiştir. Oyunda üçüncü taraf analiz aracı yoktur; oyun, mağazanın ve reklam ödüllerinin nasıl kullanıldığını görmek için kendi sunucusuna sınırlı sayıda kullanım olayı yazar (aşağıda). iPhone, iPad ve Android sürümlerinde yalnızca sen istediğinde açılan ödüllü video reklamlar vardır (Google AdMob); şerit (banner) ya da araya giren tam ekran reklam yoktur. Android sürümünde ayrıca reklamlarımızın kaç kurulum getirdiğini ölçen Meta kiti bulunur (aşağıda). Kişisel verilerini satmayız.
 
@@ -38,8 +38,6 @@ Bu bilgiler yalnızca oyunun online özelliklerini çalıştırmak, mağazanın 
 
 **Satın almalar:** İstanbul ücretsizdir; diğer şehirler tek tek ya da "Tüm şehirler" paketiyle açılır. Ayrıca oyun parası paketleri, süreli paketler, isim ve boşanma kartları, kart ve lig paketleri gibi oyun içi paketler, Reklamsız paket ve sunucu destek paketi satın alınabilir; ürünler iPhone, iPad ve Android'de aynıdır. Ödeme tamamen App Store ya da Google Play tarafından yapılır; kart bilgilerin bize hiçbir zaman gelmez. Satın almanın geçerli olduğunu doğrulamak için yalnızca mağazanın verdiği satın alma makbuzu, işlem kimliği ve ürün kimliği sunucumuzda kontrol edilir ve hesabına kaydedilir.
 
-**Başarımlar (iPhone ve iPad):** Cihazında Game Center'a giriş yaptıysan açtığın başarımlar Apple'ın Game Center hizmetine gönderilir. Game Center kimliğin sunucumuza gönderilmez.
-
 **Güncelleme ve puanlama:** Oyun açılışta yeni sürüm olup olmadığını mağazaya sorar. Bu sorguda yalnızca uygulamanın kimliği ve cihazın ülke kodu gider. Uygun bir anda mağazanın kendi puanlama penceresi gösterilebilir.
 
 ## Verilerini silme
@@ -55,7 +53,7 @@ Oyun 13 yaşından küçük çocuklara yönelik değildir ve bilerek çocuklarda
 <div class="en" markdown="1">
 # Privacy Policy — Neighboss
 
-*Last updated: 21 December 2026*
+*Last updated: 22 December 2026*
 
 Neighboss (Mahalle Patronu) is made by MiroGames. The game contains no third-party analytics tools; to see how the shop and ad rewards are used, it writes a limited set of usage events to its own server (see below). The iPhone, iPad and Android versions show rewarded video ads that open only when you ask for them (Google AdMob); there are no banner ads and no full-screen ads that interrupt play. The Android version also includes Meta's kit, which measures how many installs our ads bring (see below). We do not sell your personal data.
 
@@ -84,8 +82,6 @@ This information is used only to run the game's online features, measure how the
 **Ad measurement — Meta (Android only):** MiroGames runs ads for the game on Facebook and Instagram. To measure whether these ads work, the Android version includes Meta Platforms' (Facebook) app events kit. It only tells Meta that the game was installed and opened; technical details such as your device's advertising ID, device model, operating system, language, app version and IP address are sent with it. What you do in the game, your nickname, messages, purchases and account details are not sent to Meta. There is no Facebook login in the game and it does not access your Facebook account. Meta processes this information under its own privacy policy ([facebook.com/privacy/policy](https://www.facebook.com/privacy/policy)). On Android you can reset or delete your advertising ID under *Settings → Privacy → Ads*; your advertising ID is then not sent to Meta. The iPhone and iPad version does not include the Meta kit.
 
 **Purchases:** Istanbul is free; other cities are unlocked one by one or with the "All cities" pack. Game cash packs, timed boosts, name and divorce cards, in-game packs such as card and league packs, the Ad-free pack and the server support pack can also be bought; the products are the same on iPhone, iPad and Android. Payment is handled entirely by the App Store or Google Play; your card details never reach us. To confirm a purchase is valid, only the store's purchase receipt, transaction identifier and product identifier are checked on our server and saved to your account.
-
-**Achievements (iPhone and iPad):** If you are signed in to Game Center on your device, the achievements you unlock are sent to Apple's Game Center service. Your Game Center identifier is not sent to our server.
 
 **Updates and ratings:** When it starts, the game asks the store whether a newer version exists. Only the app's identifier and your device's country code are sent. At a suitable moment the store's own rating prompt may appear.
 
