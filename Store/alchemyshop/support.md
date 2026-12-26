@@ -1,5 +1,6 @@
 ---
 title: Simyacının Dükkânı — Support
+description: "Simyacının Dükkânı destek: sık sorulan sorular, sorun çözümleri ve bize ulaşma. — Alchemist's Shop support: common questions, fixes and how to reach us."
 theme: alchemyshop
 icon: /assets/img/alchemyshop-icon.png
 back: /Store/alchemyshop/

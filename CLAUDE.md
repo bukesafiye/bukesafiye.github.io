@@ -59,6 +59,15 @@ menu, and a page at `/Store/<slug>/` with `layout: game` (no hero icon, not list
 /developers.html). Home page cards for both come from `_includes/card.html`.
 Current apps: DeğişTokuş (`degistokus`).
 
+## Two sites, one content
+
+This site exists twice: `bukesafiye/bukesafiye.github.io` and `bukesafiye/mirogamesstudios.com` (adds /rehber/, /blog/, /sss/,
+/hakkimizda/). Game data, game pages, privacy and support pages must be the same in both: push every change to both repos.
+mirogamesstudios.com is the canonical site; bukesafiye.github.io points to it through `canonical_url` in `_config.yml`.
+When a game gets ads or purchases, update its privacy page, chips/`data_note`, and the ads answer in `/sss/` too.
+Every page needs a `description:`; `og_image` falls back to the game icon, then `/assets/img/og-mirogames.jpg`.
+Games played in landscape set `shots_yatay: true` in `Store/<slug>/index.md` (1200×552 shots).
+
 ## Older pages
 
 GhostShift, Lost & Found Office and Alchemist's Shop have hand-written `index.html` pages

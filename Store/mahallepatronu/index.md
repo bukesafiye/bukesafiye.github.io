@@ -26,7 +26,8 @@ features:
     text: { tr: "Fiyatlar tüm oyuncuların alım satımıyla değişir. İhalelere teklif ver, 2–4 kişilik ortaklık kur.", en: "Prices move with every player's trades. Bid on tenders and form partnerships of 2–4 players." }
   - title: { tr: "Mahallenin patronu", en: "Boss of the block" }
     text: { tr: "Haftalık semt sıralamasında zirveye çık, sohbet et, kurgusal siyasi partini kur ve seçim kazan.", en: "Top the weekly neighbourhood ranking, chat, found your own fictional party and win the election." }
-shots: []
+shots: ["01", "02", "03", "04", "05", "06"]
+shots_yatay: true
 genre: { tr: "Simülasyon · Ekonomi", en: "Simulation · Economy" }
 internet: { tr: "Çevrimdışı oynanır; online özellikler için internet ve hesap gerekir", en: "Plays offline; online features need the internet and an account" }
 age: { tr: "13+", en: "13+" }

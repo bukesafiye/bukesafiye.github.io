@@ -524,3 +524,18 @@ ins.adsbygoogle[data-ad-status="unfilled"] { display: none !important; }
 html { overflow-x: clip; scroll-padding-top: 96px; }
 @media (max-width: 720px) { html { scroll-padding-top: 88px; } }
 img, iframe, video, ins.adsbygoogle { max-width: 100%; }
+
+/* Oyun sayfasında H1 = logo (metin, görselin alt yazısından okunur) */
+.game-title { margin: 0; font-size: inherit; line-height: inherit; letter-spacing: normal; }
+
+/* Yatay oynanan oyunlar (Store/<slug>/index.md: shots_yatay: true) */
+.phone.yatay { width: min(560px, 100%); aspect-ratio: 1200 / 552; border-radius: 26px; padding: 8px; transform: rotate(1.5deg); }
+.phone.yatay img { border-radius: 19px; }
+.shots.yatay { grid-auto-columns: minmax(400px, 1fr); }
+.shots.yatay img { aspect-ratio: 1200 / 552; }
+@media (max-width: 860px) { .phone.yatay { width: 100%; transform: none; } }
+@media (max-width: 560px) { .shots.yatay { grid-auto-columns: 88%; } }
+
+/* Oyun sayfalarında üst menü: oyun adı + "Oyuna Git" düğmesi varken menü linkleri dar ekrana sığmaz (hepsi altbilgide de var) */
+@media (max-width: 1240px) { .site-header:has(.nav-game) .nav-link { display: none; } }
+@media (max-width: 860px) { .nav-left > .nav-game { display: none; } }

@@ -1,5 +1,6 @@
 ---
 title: Elisin — Privacy
+description: "Elisin gizlilik politikası: hesap, reklam ve takip yok; tariflerin ve ölçülerin cihazında kalır. — Elisin privacy policy: no accounts, ads or tracking; your patterns and measurements stay on your device."
 game: elisin
 back: /Store/elisin/
 back_tr: Elisin

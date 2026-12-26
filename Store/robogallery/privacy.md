@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Museum Workshop — Privacy
+description: "Müze Atölyesi gizlilik politikası: hesap, reklam ve analiz yok; Android'deki isteğe bağlı Atölye Kasası nasıl çalışır. — Museum Workshop privacy policy: no accounts, ads or analytics; how the optional Workshop Till on Android works."
 game: robogallery
 back: /Store/robogallery/
 back_tr: Müze Atölyesi

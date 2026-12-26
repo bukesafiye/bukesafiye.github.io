@@ -10,7 +10,7 @@ chips:
   - { tr: "Kule savunma", en: "Tower defense" }
   - { tr: "Çevrimdışı", en: "Offline" }
   - { tr: "TR · EN", en: "TR · EN" }
-  - { tr: "Reklamsız", en: "No ads" }
+  - { tr: "Ücretsiz", en: "Free" }
 # Store links go in _data/games.yml (google_play: https://play.google.com/store/apps/details?id=com.mirogames.linestank, app_store: ...)
 features_title: { tr: "Birleştir, geliştir, savun", en: "Merge, evolve, defend" }
 features:
@@ -25,9 +25,10 @@ features:
   - title: { tr: "15 tank serisi ve garaj", en: "15 tank series and a garage" }
     text: { tr: "Katalogdan tank serini seç, garajda hasar, ateş hızı ve menzil yükseltmeleriyle tüm ailelerini kalıcı güçlendir.", en: "Pick your tank series in the catalog and permanently boost damage, fire rate and range for whole families in the garage." }
   - title: { tr: "Sade ve çevrimdışı", en: "Simple and offline" }
-    text: { tr: "Reklam yok, oynamak için internet gerekmez; oyunun tamamı ücretsiz, Mağaza'da yalnızca isteğe bağlı tek seferlik paketler var. Türkçe/İngilizce, ses, müzik ve titreşim ayarları; ilerlemen cihazında kalır.", en: "No ads and no internet needed to play; the whole game is free, the Shop only has optional one-time packs. English/Turkish, sound, music and vibration settings; your progress stays on your device." }
+    text: { tr: "Oynamak için internet gerekmez ve oyunun tamamı ücretsiz; Android'de isteğe bağlı ödüllü reklamlar ve tek seferlik paketler var. Türkçe/İngilizce, ses, müzik ve titreşim ayarları; ilerlemen cihazında kalır.", en: "No internet needed to play and the whole game is free; Android has optional rewarded ads and one-time packs. English/Turkish, sound, music and vibration settings; your progress stays on your device." }
 # assets/img/shots/linestank-tr-01.jpg ... linestank-en-05.jpg (540x960); the first is shown in the phone frame
 shots: ["01", "02", "03", "04", "05"]
+data_note: { tr: "İlerleme cihazında saklanır; Android'de isteğe bağlı reklam", en: "Progress is stored on your device; optional ads on Android" }
 genre: { tr: "Kule savunma · Strateji · Birleştirme", en: "Tower defense · Strategy · Merge" }
 age: { tr: "3+ (PEGI 3)", en: "3+ (PEGI 3)" }
 quote: { tr: "Hattı sen tutacaksın.", en: "The line is yours to hold." }

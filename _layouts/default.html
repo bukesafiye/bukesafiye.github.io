@@ -11,14 +11,17 @@
   <meta name="description" content="{{ page.description | default: site.description }}">
   <meta property="og:title" content="{% if page.title %}{{ page.title }} · {% endif %}MiroGames">
   <meta property="og:description" content="{{ page.description | default: site.description }}">
-  {% assign og = page.og_image | default: game.icon %}{% if og %}<meta property="og:image" content="{{ og | absolute_url }}">{% endif %}
-  <link rel="canonical" href="{{ page.url | absolute_url }}">
-  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  {%- comment %} Paylaşım görseli: sayfanın og_image'ı, oyunun/sayfanın ikonu, yoksa genel MiroGames kartı {% endcomment %}
+  {%- assign og = page.og_image | default: game.icon | default: page.icon | default: '/assets/img/og-mirogames.jpg' %}
+  {%- assign og_card = 'summary' %}{% if og == '/assets/img/og-mirogames.jpg' %}{% assign og_card = 'summary_large_image' %}{% endif %}
+  <meta property="og:image" content="{{ og | absolute_url }}">
+  <link rel="canonical" href="{{ site.canonical_url | default: site.url }}{{ page.url | replace: 'index.html', '' }}">
+  <meta property="og:url" content="{{ site.canonical_url | default: site.url }}{{ page.url | replace: 'index.html', '' }}">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MiroGames">
   <meta property="og:locale" content="tr_TR">
   <meta property="og:locale:alternate" content="en_US">
-  <meta name="twitter:card" content="{{ page.twitter_card | default: "summary" }}">
+  <meta name="twitter:card" content="{{ page.twitter_card | default: og_card }}">
   <link rel="icon" type="image/png" href="{{ page.icon | default: game.icon | default: '/assets/img/favicon.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
   <meta name="theme-color" content="#07090c">

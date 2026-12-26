@@ -1,5 +1,6 @@
 ---
 title: Lost & Found Office — Support
+description: "Kayıp Eşya Bürosu destek: sık sorulan sorular, sorun çözümleri ve bize ulaşma. — Lost & Found Office support: common questions, fixes and how to reach us."
 theme: lost
 icon: /assets/img/lostfound-icon.png
 back: /Store/lostfoundgame/

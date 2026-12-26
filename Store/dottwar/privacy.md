@@ -1,5 +1,6 @@
 ---
 title: Nokta Savaşı — Privacy
+description: "Nokta Savaşı gizlilik politikası: oyunun hangi verileri kullandığı ve verilerini nasıl silebileceğin. — Dot War privacy policy: what data the game uses and how to delete yours."
 back: /
 back_tr: MiroGames
 back_en: MiroGames

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: DinoGallery — Privacy
+description: "DinoGallery gizlilik politikası: hesap, reklam ve takip yok; oyun internetsiz oynanır. — DinoGallery privacy policy: no accounts, ads or tracking; the game plays offline."
 back: /
 back_tr: MiroGames
 back_en: MiroGames

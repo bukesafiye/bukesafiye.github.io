@@ -1,5 +1,6 @@
 ---
 title: Kafamatik — Privacy
+description: "Kafamatik gizlilik politikası: cihazında saklananlar, Android'deki ödüllü reklamlar, Yıldız Dükkânı ve Play Oyunlar. — Kafamatik privacy policy: what stays on your device, rewarded ads, the Star Shop and Play Games on Android."
 game: kafamatik
 back: /Store/kafamatik/
 back_tr: Kafamatik

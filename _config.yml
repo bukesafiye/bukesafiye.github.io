@@ -1,4 +1,6 @@
 url: https://bukesafiye.github.io
+# Arama motorları için asıl site: aynı sayfaların canonical adresi burayı gösterir (_layouts/default.html, game.html)
+canonical_url: https://mirogamesstudios.com
 title: MiroGames
 description: Games by MiroGames
 theme: jekyll-theme-minimal

@@ -1,5 +1,6 @@
 ---
 title: Dedektif Bros — Privacy
+description: "Dedektif Bros gizlilik politikası: hesap ve reklam yok; yerel Wi‑Fi izinleri ve Android'deki isteğe bağlı satın almalar. — Dedektif Bros privacy policy: no accounts or ads; local Wi‑Fi permissions and optional purchases on Android."
 game: dedektifbros
 back: /Store/dedektifbros/
 back_tr: Dedektif Bros

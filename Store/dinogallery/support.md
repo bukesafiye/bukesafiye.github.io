@@ -1,6 +1,7 @@
 ---
 layout: default
 title: DinoGallery — Support
+description: "DinoGallery destek: sık sorulan sorular, sorun çözümleri ve bize ulaşma. — DinoGallery support: common questions, fixes and how to reach us."
 back: /
 back_tr: MiroGames
 back_en: MiroGames

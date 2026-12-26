@@ -1,5 +1,6 @@
 ---
 title: GhostShift — Privacy
+description: "Hayalet Vardiya gizlilik politikası: hesap, reklam ve analiz yok; Android'deki isteğe bağlı Patronun Kasası nasıl çalışır. — GhostShift privacy policy: no accounts, ads or analytics; how the optional Owner's Safe on Android works."
 theme: ghost
 icon: /assets/img/ghostshift-icon.png
 back: /Store/ghostshift/

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: LineStank — Privacy
+description: "LineStank gizlilik politikası: cihazında saklananlar, Android'deki ödüllü reklamlar ve tek seferlik paketler. — LineStank privacy policy: what stays on your device, rewarded ads and one-time packs on Android."
 game: linestank
 back: /Store/linestank/
 back_tr: LineStank

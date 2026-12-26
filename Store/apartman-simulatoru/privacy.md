@@ -1,5 +1,6 @@
 ---
 title: "Apartman Simülatörü: Komşular (Apartment Simulator: Neighbors) — Privacy"
+description: "Apartman Simülatörü gizlilik politikası: cihazında saklananlar, Android'deki ödüllü reklamlar ve isteğe bağlı satın almalar. — Apartment Simulator privacy policy: what stays on your device, rewarded ads on Android and optional purchases."
 game: apartman-simulatoru
 back: /Store/apartman-simulatoru/
 back_tr: "Apartman Simülatörü: Komşular"

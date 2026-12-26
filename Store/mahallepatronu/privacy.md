@@ -1,5 +1,6 @@
 ---
 title: Mahalle Patronu (Neighboss) — Privacy
+description: "Mahalle Patronu gizlilik politikası: hesap, sohbet, bulut kaydı, ödüllü reklamlar, ölçüm ve satın almalarda hangi verilerin kullanıldığı. — Neighboss privacy policy: data used for accounts, chat, cloud saves, rewarded ads, analytics and purchases."
 game: mahallepatronu
 back: /Store/mahallepatronu/
 back_tr: Mahalle Patronu

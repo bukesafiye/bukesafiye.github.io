@@ -1,5 +1,6 @@
 ---
 title: GhostShift — Support
+description: "Hayalet Vardiya destek: sık sorulan sorular, sorun çözümleri ve bize ulaşma. — GhostShift support: common questions, fixes and how to reach us."
 theme: ghost
 icon: /assets/img/ghostshift-icon.png
 back: /Store/ghostshift/

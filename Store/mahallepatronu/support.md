@@ -1,5 +1,6 @@
 ---
 title: Mahalle Patronu (Neighboss) — Support
+description: "Mahalle Patronu destek: sık sorulan sorular, sorun çözümleri ve bize ulaşma. — Neighboss support: common questions, fixes and how to reach us."
 game: mahallepatronu
 back: /Store/mahallepatronu/
 back_tr: Mahalle Patronu

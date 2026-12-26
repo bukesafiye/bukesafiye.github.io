@@ -1,6 +1,7 @@
 ---
 layout: default
 title: LineStank — Support
+description: "LineStank destek: sık sorulan sorular, sorun çözümleri ve bize ulaşma. — LineStank support: common questions, fixes and how to reach us."
 game: linestank
 back: /Store/linestank/
 back_tr: LineStank

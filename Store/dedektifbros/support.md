@@ -1,5 +1,6 @@
 ---
 title: Dedektif Bros — Support
+description: "Dedektif Bros destek: sık sorulan sorular, sorun çözümleri ve bize ulaşma. — Dedektif Bros support: common questions, fixes and how to reach us."
 game: dedektifbros
 back: /Store/dedektifbros/
 back_tr: Dedektif Bros

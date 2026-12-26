@@ -1,5 +1,6 @@
 ---
 title: Lost & Found Office — Privacy
+description: "Kayıp Eşya Bürosu gizlilik politikası: hesap, reklam ve analiz yok; ilerlemen yalnızca cihazında. — Lost & Found Office privacy policy: no accounts, ads or analytics; progress stays on your device."
 theme: lost
 icon: /assets/img/lostfound-icon.png
 back: /Store/lostfoundgame/

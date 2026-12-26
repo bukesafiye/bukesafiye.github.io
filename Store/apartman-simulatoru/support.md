@@ -1,5 +1,6 @@
 ---
 title: "Apartman Simülatörü: Komşular (Apartment Simulator: Neighbors) — Support"
+description: "Apartman Simülatörü destek: sık sorulan sorular, sorun çözümleri ve bize ulaşma. — Apartment Simulator support: common questions, fixes and how to reach us."
 game: apartman-simulatoru
 back: /Store/apartman-simulatoru/
 back_tr: "Apartman Simülatörü: Komşular"

@@ -2,7 +2,7 @@
 layout: game
 game: kafamatik
 title: Kafamatik
-description: "Kafamatik: brain games in one app. Matchstick Master, Balloon Puzzle, Safe Cracker, Pattern Train, Neighbourhood Detective, Pipe Master, Bridges, Lights Out, Loop, Magnets, Spot the Difference, Find the Shadow, Shape Memory, Roll the Cube, Queen's Peace, Word Crossing and Step Up. Offline, no ads, Turkish and English."
+description: "Kafamatik: brain games in one app. Matchstick Master, Balloon Puzzle, Safe Cracker, Pattern Train, Neighbourhood Detective, Pipe Master, Bridges, Lights Out, Loop, Magnets, Spot the Difference, Find the Shadow, Shape Memory, Roll the Cube, Queen's Peace, Word Crossing and Step Up. Plays offline, in Turkish and English."
 lead:
   tr: "Kafamatik birbirinden farklı zekâ oyunlarını tek uygulamada toplar. Kibritleri taşıyarak eşitlikleri düzelt, dedektif defterinle mahallenin gizemlerini çöz, boruları döndürüp suyu akıt, adaları köprülerle bağla, ipuçlarıyla kasanın şifresini bul, vezirleri barıştır, gizli kelimeleri bul ve basamakları tırman. Her gün yeni bir bulmaca, yıldızlar ve rozetler seni bekliyor."
   en: "Kafamatik puts all kinds of brain games in one app. Move matchsticks to fix equations, solve neighbourhood mysteries with your detective's notebook, turn the pipes to let the water flow, bridge the islands and follow the clues to crack the safe, make peace among the queens, find hidden words and climb the ladder. A new puzzle every day, stars and badges."
@@ -25,7 +25,7 @@ features:
   - title: { tr: "Desen Treni", en: "Pattern Train" }
     text: { tr: "Trendeki resimler sırayla tekrar ediyor. ❓ vagona hangi resim gelir? Yazı yok, yalnızca resimler.", en: "The pictures on the train repeat in order. Which one goes in the ❓ wagon? No text, just pictures." }
   - title: { tr: "Günün Bulmacası, sade tasarım", en: "Daily puzzle, simple design" }
-    text: { tr: "Her gün yeni bir bulmaca, seri, yıldızlar ve rozetler. Her oyunun ilk bölümünde adım adım anlatım. Reklam yok, internet gerekmez; Android'de isteğe bağlı Yıldız Dükkânı ve Play Oyunlar ile bulut kayıt ve başarımlar. Karanlık mod ve büyük dokunma alanları.", en: "A new puzzle every day, streaks, stars and badges. A step-by-step guide in the first level of every game. No ads and no internet needed; an optional Star Shop and optional Play Games cloud save and achievements on Android. Dark mode and big touch targets." }
+    text: { tr: "Her gün yeni bir bulmaca, seri, yıldızlar ve rozetler. Her oyunun ilk bölümünde adım adım anlatım. Oynamak için internet gerekmez; Android'de isteğe bağlı ödüllü reklamlar, Yıldız Dükkânı ve Play Oyunlar ile bulut kayıt ve başarımlar. Karanlık mod ve büyük dokunma alanları.", en: "A new puzzle every day, streaks, stars and badges. A step-by-step guide in the first level of every game. No internet needed to play; on Android there are optional rewarded ads, a Star Shop, and Play Games cloud save and achievements. Dark mode and big touch targets." }
 # Every game in the app, in home-screen order (www/js/app.js HOME_FIRST) (icons: assets/img/kafamatik/<id>.webp, copied from the game's www/assets/icons/)
 mini_games_title: { tr: "Oyunlar", en: "Games" }
 mini_games_note:
@@ -106,6 +106,7 @@ shot_alts:
   - { tr: "Vezir Barışı hayvan yerleştirme bulmacası", en: "Queen's Peace animal placing puzzle" }
   - { tr: "Kelime Kavşağı kesişen kelimeler", en: "Word Crossing crossing words" }
   - { tr: "Terfi kervan yolu kartları", en: "Step Up caravan road cards" }
+data_note: { tr: "İlerleme cihazında saklanır; Android'de isteğe bağlı reklam", en: "Progress is stored on your device; optional ads on Android" }
 genre: { tr: "Bulmaca · Zekâ · Mantık", en: "Puzzle · Brain · Logic" }
 age: { tr: "13+", en: "13+" }
 quote: { tr: "Kafana güveniyor musun?", en: "Do you trust your brain?" }

@@ -1,5 +1,6 @@
 ---
 title: Hoplop — Support
+description: "Hoplop destek: sık sorulan sorular, sorun çözümleri ve bize ulaşma. — Hoplop support: common questions, fixes and how to reach us."
 game: hoplop
 back: /
 back_tr: MiroGames

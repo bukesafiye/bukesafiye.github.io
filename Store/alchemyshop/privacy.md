@@ -1,5 +1,6 @@
 ---
 title: Simyacının Dükkânı — Privacy
+description: "Simyacının Dükkânı gizlilik politikası: hesap, reklam ve analiz yok; ilerlemen yalnızca cihazında. — Alchemist's Shop privacy policy: no accounts, ads or analytics; progress stays on your device."
 theme: alchemyshop
 icon: /assets/img/alchemyshop-icon.png
 back: /Store/alchemyshop/

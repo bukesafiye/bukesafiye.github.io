@@ -1,5 +1,6 @@
 ---
 title: Elisin — Support
+description: "Elisin destek: sık sorulan sorular, sorun çözümleri ve bize ulaşma. — Elisin support: common questions, fixes and how to reach us."
 game: elisin
 back: /Store/elisin/
 back_tr: Elisin

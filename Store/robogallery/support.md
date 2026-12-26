@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Museum Workshop — Support
+description: "Müze Atölyesi destek: sık sorulan sorular, sorun çözümleri ve bize ulaşma. — Museum Workshop support: common questions, fixes and how to reach us."
 game: robogallery
 back: /Store/robogallery/
 back_tr: Müze Atölyesi

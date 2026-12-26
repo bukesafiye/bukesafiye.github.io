@@ -125,7 +125,7 @@
     - { tr: "Bulmaca", en: "Puzzle" }
     - { tr: "Çok oyunlu", en: "Many games" }
     - { tr: "13+ yaş", en: "Ages 13+" }
-    - { tr: "Reklamsız", en: "No ads" }
+    - { tr: "Ücretsiz", en: "Free" }
   color: "#ff7ec4"
   glow: "rgba(255, 126, 196, .3)"
   theme: { glow: "rgba(60, 140, 255, .28)", button_text: "#1c1206" }
@@ -146,7 +146,7 @@
   chips:
     - { tr: "Kule savunma", en: "Tower defense" }
     - { tr: "Birleştirme", en: "Merge" }
-    - { tr: "Reklamsız", en: "No ads" }
+    - { tr: "Ücretsiz", en: "Free" }
   color: "#9be86a"
   glow: "rgba(155, 232, 106, .3)"
   theme: { glow: "rgba(101, 220, 249, .28)", button_text: "#1c1206" }

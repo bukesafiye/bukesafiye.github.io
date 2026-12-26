@@ -1,5 +1,6 @@
 ---
 title: Nokta Savaşı — Support
+description: "Nokta Savaşı destek: sık sorulan sorular, sorun çözümleri ve bize ulaşma. — Dot War support: common questions, fixes and how to reach us."
 back: /
 back_tr: MiroGames
 back_en: MiroGames

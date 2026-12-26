@@ -1,5 +1,6 @@
 ---
 title: CUPPA — Support
+description: "CUPPA destek: sık sorulan sorular, sorun çözümleri ve bize ulaşma. — CUPPA support: common questions, fixes and how to reach us."
 game: cuppa
 back: /Store/cuppa/
 back_tr: CUPPA

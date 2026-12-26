@@ -1,5 +1,6 @@
 ---
 title: CUPPA — Privacy
+description: "CUPPA gizlilik politikası: kişisel veri toplanmaz; Android'deki isteğe bağlı Altın Dükkanı nasıl çalışır. — CUPPA privacy policy: no personal data collected; how the optional Gold Shop on Android works."
 game: cuppa
 back: /Store/cuppa/
 back_tr: CUPPA

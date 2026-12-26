@@ -1,5 +1,6 @@
 ---
 title: DeğişTokuş — Support
+description: "DeğişTokuş destek: sık sorulan sorular, sorun çözümleri ve bize ulaşma. — DeğişTokuş support: common questions, fixes and how to reach us."
 game: degistokus
 back: /Store/degistokus/
 back_tr: DeğişTokuş

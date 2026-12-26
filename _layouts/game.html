@@ -14,12 +14,14 @@ Every text field is { tr: "...", en: "..." }.
   <div class="wrap game-hero-grid">
     <div>
       {%- include mobile-get.html game=g %}
+      <h1 class="game-title">
       {%- if g.logo.tr == g.logo.en %}
       <img class="game-logo" src="{{ g.logo.tr | relative_url }}" alt="{{ g.name.en }}">
       {%- else %}
       <img class="game-logo tr" src="{{ g.logo.tr | relative_url }}" alt="{{ g.name.tr }}">
       <img class="game-logo en" src="{{ g.logo.en | relative_url }}" alt="{{ g.name.en }}">
       {%- endif %}
+      </h1>
       <p class="lead">
         <span class="tr">{{ page.lead.tr }}</span>
         <span class="en">{{ page.lead.en }}</span>
@@ -39,7 +41,7 @@ Every text field is { tr: "...", en: "..." }.
       {%- include store.html game=g part='qr' %}
     </div>
     {%- if page.shots.size > 0 %}
-    <div class="phone">
+    <div class="phone{% if page.shots_yatay %} yatay{% endif %}">
       {%- assign first = page.shots | first %}
       <img class="tr" src="{{ shot_dir | append: '-tr-' | append: first | append: '.jpg' | relative_url }}" alt="{{ g.name.tr }} oyun içi ekran">
       <img class="en" src="{{ shot_dir | append: '-en-' | append: first | append: '.jpg' | relative_url }}" alt="{{ g.name.en }} gameplay screen">
@@ -88,7 +90,7 @@ Every text field is { tr: "...", en: "..." }.
 <section class="section">
   <div class="wrap">
     <div class="section-head"><h2><span class="tr">Ekranlar</span><span class="en">Screens</span></h2></div>
-    <div class="shots">
+    <div class="shots{% if page.shots_yatay %} yatay{% endif %}">
       {%- for s in page.shots %}
       {%- assign alt = page.shot_alts[forloop.index0] %}
       <figure>
@@ -128,7 +130,7 @@ Every text field is { tr: "...", en: "..." }.
   "name": {{ g.name.en | jsonify }},
   "alternateName": {{ g.name.tr | jsonify }},
   "description": {{ page.description | jsonify }},
-  "url": {{ page.url | absolute_url | jsonify }},
+  "url": {{ page.url | prepend: site.canonical_url | jsonify }},
   "image": {{ g.icon | absolute_url | jsonify }},
   "applicationCategory": {{ page.app_category | default: 'GameApplication' | jsonify }},
   "operatingSystem": "Android, iOS",

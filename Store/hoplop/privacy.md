@@ -1,5 +1,6 @@
 ---
 title: Hoplop — Privacy
+description: "Hoplop gizlilik politikası: hesap, reklam ve takip yok; oyun internetsiz oynanır. — Hoplop privacy policy: no accounts, ads or tracking; the game plays offline."
 game: hoplop
 back: /
 back_tr: MiroGames

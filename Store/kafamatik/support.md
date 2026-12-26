@@ -1,5 +1,6 @@
 ---
 title: Kafamatik — Support
+description: "Kafamatik destek: sık sorulan sorular, sorun çözümleri ve bize ulaşma. — Kafamatik support: common questions, fixes and how to reach us."
 game: kafamatik
 back: /Store/kafamatik/
 back_tr: Kafamatik
